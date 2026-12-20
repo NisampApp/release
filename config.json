@@ -1,1 +1,1 @@
-{"apk":"https://github.com/NisampApp/release/nisamp-v1.apk","data":"","servers":{"internet":"https://github.com/NisampApp/release/servers-internet.json","promoted":"https://github.com/NisampApp/release/servers-internet.json"},"version":"1.0.0"}
+{"apk":"https://github.com/NisampApp/release/nisamp-v1.apk","data":"","servers":{"internet":"https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json","promoted":"https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"},"version":"1.0.0"}
