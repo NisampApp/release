@@ -1,6 +1,366 @@
 [
   {
-    "ip": "66.70.203.212",
+    "ip": "5.57.37.97",
+    "port": 7777,
+    "hostname": "Royal Game: RPG Server",
+    "players": 1,
+    "max_players": 100,
+    "gamemode": "Royal:RPG v1.8",
+    "version": "0.3.7-R2",
+    "language": "IR-FA~US-EN"
+  },
+  {
+    "ip": "45.126.208.16",
+    "port": 7777,
+    "hostname": "NOVO IP: 188.220.174.177",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Mudamos de IP",
+    "version": "0.3.7-R2",
+    "language": "\"Portugues | Brasil\""
+  },
+  {
+    "ip": "213.32.6.232",
+    "port": 7777,
+    "hostname": "              Horizon Roleplay [hzgaming.net]",
+    "players": 129,
+    "max_players": 500,
+    "gamemode": "HZ:RP v2.4.47(z)",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "54.38.218.179",
+    "port": 7777,
+    "hostname": "SA:MP Turkiye CnR | En Iyi Hirsiz Polis | PC/Mobil",
+    "players": 9,
+    "max_players": 878,
+    "gamemode": "Turkiye/HirsizPolis/Turkey/CNR",
+    "version": "0.3.DL-R1",
+    "language": "Turkish"
+  },
+  {
+    "ip": "91.134.166.76",
+    "port": 7777,
+    "hostname": "Play on 91.134.166.76:8085 for a free lollypop",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "Zombies Vs Humans (v9.0)",
+    "version": "omp 1.4.0.2783",
+    "language": "English/Espaсol (EN/ES/BR/RU)"
+  },
+  {
+    "ip": "217.144.184.90",
+    "port": 7777,
+    "hostname": "Русский дрифт + DM сервер-1 [0.3.7]",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Drift + DM Server",
+    "version": "omp 1.5.8.3079",
+    "language": "Russian"
+  },
+  {
+    "ip": "51.68.126.151",
+    "port": 7777,
+    "hostname": "[open.mp] San Andreas Police Pursuits [Ban Amnesty]",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "SA-PP 4.2.1-R1",
+    "version": "omp 1.4.0.2783",
+    "language": "English"
+  },
+  {
+    "ip": "94.23.168.153",
+    "port": 7555,
+    "hostname": "Riven Roleplay S3",
+    "players": 0,
+    "max_players": 180,
+    "gamemode": "RivenRp",
+    "version": "omp 1.5.8.3079",
+    "language": "English"
+  },
+  {
+    "ip": "202.61.198.12",
+    "port": 7777,
+    "hostname": "[ENG|GER] Street Bizz [v1.1.0]",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "FreeroamDMRaceStuntDerbyGungam",
+    "version": "0.3.7-R3",
+    "language": "English, German"
+  },
+  {
+    "ip": "198.50.207.187",
+    "port": 7777,
+    "hostname": "[ES] •|    Dixel Roleplay    |• ЎSistemas Unicos!",
+    "players": 11,
+    "max_players": 590,
+    "gamemode": "RP Espaсol v13.4.0",
+    "version": "0.3.7-R2",
+    "language": "Espaсol - Spanish"
+  },
+  {
+    "ip": "162.222.17.43",
+    "port": 7777,
+    "hostname": "TFM GF Server [0.3DL]",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "TDGF Gen14 OMP",
+    "version": "omp 1.4.0.2783",
+    "language": "Traditional Chinese/дё­ж–‡"
+  },
+  {
+    "ip": "80.66.82.163",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / FIRE [Amazing Online]",
+    "players": 613,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:08 [3.8.3]"
+  },
+  {
+    "ip": "144.217.62.159",
+    "port": 7777,
+    "hostname": "ARCADE PVP | #SampPVP",
+    "players": 29,
+    "max_players": 200,
+    "gamemode": "Arcade PVP | Brasil",
+    "version": "0.3.7-R2",
+    "language": "Brasil [PT/BR]"
+  },
+  {
+    "ip": "185.71.66.21",
+    "port": 7771,
+    "hostname": "Absolute Role Play | Platinum | GTA-SAMP.COM",
+    "players": 782,
+    "max_players": 1000,
+    "gamemode": "RP/RPG/RolePlay",
+    "version": "0.3.7-R2",
+    "language": "Russian/Русский/русский"
+  },
+  {
+    "ip": "54.37.194.16",
+    "port": 7777,
+    "hostname": "Vice Roleplay ~ viceroleplay.com ~.gg/VICE [TR]",
+    "players": 329,
+    "max_players": 650,
+    "gamemode": "Vice Roleplay v4.5",
+    "version": "0.3.DL-R1",
+    "language": "Turkish"
+  },
+  {
+    "ip": "51.79.55.57",
+    "port": 7777,
+    "hostname": "Shared Roleplay [rol.shared-mp.es]",
+    "players": 0,
+    "max_players": 500,
+    "gamemode": "SRP - v0.60.8b Espaсol",
+    "version": "0.3.7-R2",
+    "language": "Espaсol - Spanish"
+  },
+  {
+    "ip": "51.89.188.191",
+    "port": 7777,
+    "hostname": "|  BTTDM Zombie Survival (0.3.7)  |",
+    "players": 21,
+    "max_players": 80,
+    "gamemode": "BTTDM Zombie",
+    "version": "0.3.7-R2",
+    "language": "The Last Signal"
+  },
+  {
+    "ip": "46.174.52.246",
+    "port": 7777,
+    "hostname": "•[0.3.7]•РУССКИЙ ДРИФТ СЕРВЕР • RDS • | Акция x2",
+    "players": 35,
+    "max_players": 300,
+    "gamemode": "DRIFT | DM | GANGWAR",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "185.169.134.67",
+    "port": 7777,
+    "hostname": "Evolve-Rp.Ru | Server: Saint-Louis | Client: 0.3.7",
+    "players": 875,
+    "max_players": 1000,
+    "gamemode": "Evolve-Rp.Ru Russia",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "51.89.188.190",
+    "port": 7777,
+    "hostname": "BlackTurbo's World of CandyGirl's Fun!",
+    "players": 6,
+    "max_players": 100,
+    "gamemode": "BTTDM~RP - Freeroam/DM",
+    "version": "omp 1.4.0.2783",
+    "language": "English/Any"
+  },
+  {
+    "ip": "2.26.49.117",
+    "port": 7788,
+    "hostname": "Arizona rp NEW",
+    "players": 0,
+    "max_players": 1000,
+    "gamemode": "Arizona-Rp",
+    "version": "0.3.7-R2",
+    "language": "Russia"
+  },
+  {
+    "ip": "176.31.198.241",
+    "port": 7777,
+    "hostname": "[ENG] WTLS 2 - Christmas bonuses",
+    "players": 220,
+    "max_players": 400,
+    "gamemode": "Freeroam RP Cops Race Gangs",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "34.231.191.151",
+    "port": 7777,
+    "hostname": ".::[0.3.7] Red Zone [Espaсol DM/Race/Freeroam]::.",
+    "players": 0,
+    "max_players": 99,
+    "gamemode": "Espaсol DM/Freeroam/Race/Red Zone",
+    "version": "omp 1.4.0.2783",
+    "language": "Espaсol / Latino"
+  },
+  {
+    "ip": "15.204.145.236",
+    "port": 7777,
+    "hostname": "GTA NewGamers #2 | Juego de Rol | New York",
+    "players": 179,
+    "max_players": 1000,
+    "gamemode": "RP - ESP - [PC/Android]",
+    "version": "0.3.7-R2",
+    "language": "ESP v6.2.141"
+  },
+  {
+    "ip": "195.18.27.226",
+    "port": 1383,
+    "hostname": "San Fierro Stories | Medium RP",
+    "players": 0,
+    "max_players": 70,
+    "gamemode": "SFS 26.12.152",
+    "version": "0.3.7-R2",
+    "language": "Russian | Ukrainian"
+  },
+  {
+    "ip": "51.15.108.122",
+    "port": 1337,
+    "hostname": "SR_team Cheating",
+    "players": 0,
+    "max_players": 10,
+    "gamemode": "Prime-Hack CheatAllowing",
+    "version": "0.3.7-R2",
+    "language": ""
+  },
+  {
+    "ip": "185.105.90.107",
+    "port": 4327,
+    "hostname": "SampRp | lvl kk Hotel",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "«Samp-RP»",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "178.32.234.17",
+    "port": 7777,
+    "hostname": "[ENG] WTLS 3 - Christmas bonuses",
+    "players": 91,
+    "max_players": 300,
+    "gamemode": "Freeroam RP Cops Race Gangs",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "91.211.244.140",
+    "port": 7777,
+    "hostname": "GTALG.LT || Sventinis. Dovanos",
+    "players": 14,
+    "max_players": 200,
+    "gamemode": "# LG.24.07",
+    "version": "omp 1.3.1.2748",
+    "language": "LTU"
+  },
+  {
+    "ip": "147.135.91.184",
+    "port": 7777,
+    "hostname": "Los Santos - Juego de Rol [samp.ls-rp.es]",
+    "players": 0,
+    "max_players": 400,
+    "gamemode": "Unknown",
+    "version": "0.3.7-R2",
+    "language": "Spanish"
+  },
+  {
+    "ip": "178.32.234.18",
+    "port": 7777,
+    "hostname": "[CZ/SK/ENG] WTLS - Vanocni bonusy",
+    "players": 80,
+    "max_players": 400,
+    "gamemode": "Freeroam RP Cops Race Gangs",
+    "version": "0.3.7-R2",
+    "language": "Czech Slovak English SK"
+  },
+  {
+    "ip": "80.66.82.219",
+    "port": 7777,
+    "hostname": "Мародёры | Выживание",
+    "players": 9,
+    "max_players": 300,
+    "gamemode": "Survival, DayZ, Rust, PvP",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "194.147.32.4",
+    "port": 7777,
+    "hostname": "Crime Streets RPG Orange",
+    "players": 6,
+    "max_players": 97,
+    "gamemode": "CS:RPG v1.1a",
+    "version": "0.3.7-R3",
+    "language": "Russian"
+  },
+  {
+    "ip": "151.242.227.111",
+    "port": 7777,
+    "hostname": "Brasil Roleplay Oficial #1 | discord.gg/brasilrp",
+    "players": 386,
+    "max_players": 900,
+    "gamemode": "RP | BRP #1 Android",
+    "version": "omp 1.6.7.3218",
+    "language": "Portugues PT/BR"
+  },
+  {
+    "ip": "195.181.247.190",
+    "port": 7777,
+    "hostname": "LRG.LT - Lik iрtikimas tam, nuo ko pradлjai",
+    "players": 0,
+    "max_players": 124,
+    "gamemode": "LRG.LT 2022-06-18",
+    "version": "0.3.7",
+    "language": "Lietuviu k."
+  },
+  {
+    "ip": "80.66.71.6",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / ROSE [Amazing Online]",
+    "players": 605,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:09 [3.8.3]"
+  },
+  {
+    "ip": "51.79.37.125",
     "port": 7777,
     "hostname": "FZ Roleplay [S1] Rol en espaсol",
     "players": 897,
@@ -10,14 +370,24 @@
     "language": "Espaсol - Spanish"
   },
   {
-    "ip": "185.239.239.92",
+    "ip": "194.93.2.23",
     "port": 7777,
-    "hostname": "RevolutionX DM/Stunt/Race/Freeroam v8.7.0 [0.3.7/DL]",
-    "players": 0,
-    "max_players": 994,
-    "gamemode": "Stunts/Race/DM/Freeroam/Events",
-    "version": "omp 1.6.7.3218",
-    "language": "English"
+    "hostname": "Вишнёвка RP | Вишня [1]",
+    "players": 10,
+    "max_players": 500,
+    "gamemode": "Вишнёвка RP | v0.1",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "80.66.82.189",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / LIME [Amazing Online]",
+    "players": 769,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:08 [3.8.3]"
   },
   {
     "ip": "51.77.237.112",
@@ -30,12 +400,132 @@
     "language": "English"
   },
   {
-    "ip": "153.76.163.45",
+    "ip": "128.199.222.6",
     "port": 7777,
-    "hostname": "[RU] Porttown SAMP | ОБТ",
+    "hostname": "RD Gangwars [Under Development]",
     "players": 0,
-    "max_players": 60,
-    "gamemode": "Porttown v0.8.0",
+    "max_players": 100,
+    "gamemode": "TDM / Freeroam - ",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "212.57.115.244",
+    "port": 7777,
+    "hostname": "     •  RUSSIAN DRIFT SERVER  •  RDS  •  DM  •",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "   • Drift • Dm • Race •",
+    "version": "omp 1.6.7.3218",
+    "language": "Russian - English"
+  },
+  {
+    "ip": "80.66.82.194",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / GREEN [Amazing Online]",
+    "players": 630,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:11 [3.8.3]"
+  },
+  {
+    "ip": "87.98.244.30",
+    "port": 7777,
+    "hostname": "Optimized PvP Cops Gangs [ TFE ]         ",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Freeroam",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "188.127.241.74",
+    "port": 2166,
+    "hostname": "•• HARVY RP | 10 LVL | Summit | 100KK, 5K Donate •",
+    "players": 0,
+    "max_players": 1000,
+    "gamemode": "Harvy RP",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "145.239.150.108",
+    "port": 7778,
+    "hostname": "[BS] Balkan School | Vinewood | V2.9 + WE",
+    "players": 251,
+    "max_players": 500,
+    "gamemode": "[BS:RP] V2.9 by Infinity",
+    "version": "0.3.7-R2",
+    "language": "Balkanski"
+  },
+  {
+    "ip": "46.174.48.50",
+    "port": 7788,
+    "hostname": "Survival RP || New Fortress",
+    "players": 0,
+    "max_players": 25,
+    "gamemode": "Survival/Выживание",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "185.9.145.160",
+    "port": 7777,
+    "hostname": "[0.3.7]                        wellsuch DRIFT",
+    "players": 5,
+    "max_players": 50,
+    "gamemode": "DRIFT.RP.TDM.DM.RACE",
+    "version": "0.3.7-R3",
+    "language": "English/Russian"
+  },
+  {
+    "ip": "80.66.82.193",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / YELLOW [Amazing Online]",
+    "players": 827,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:10 [3.8.3]"
+  },
+  {
+    "ip": "172.96.172.126",
+    "port": 7807,
+    "hostname": "GTA Multigames v6.13 | MAS MALETEROS!! ZRP",
+    "players": 1,
+    "max_players": 10,
+    "gamemode": "Zombie RP TDM Rol Survival FR",
+    "version": "0.3.7-R2",
+    "language": "ES EN BR RU"
+  },
+  {
+    "ip": "185.169.134.84",
+    "port": 7777,
+    "hostname": "|       Trinity Roleplay  №1      |",
+    "players": 204,
+    "max_players": 970,
+    "gamemode": "Trinity GM Roleplay - 70079f2c",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "217.182.36.95",
+    "port": 7777,
+    "hostname": "                  Lawless Roleplay [Double EXP!]",
+    "players": 7,
+    "max_players": 500,
+    "gamemode": "LRP v2.5.70",
+    "version": "0.3.7-R3",
+    "language": "English"
+  },
+  {
+    "ip": "185.169.134.85",
+    "port": 7777,
+    "hostname": "|       Trinity Roleplay  №2      |",
+    "players": 9,
+    "max_players": 970,
+    "gamemode": "Trinity GM Roleplay - 70079f2c",
     "version": "0.3.7-R2",
     "language": "Russian"
   },
@@ -50,189 +540,19 @@
     "language": "Espaсol - Spanish"
   },
   {
-    "ip": "51.83.49.125",
-    "port": 16448,
-    "hostname": "Sunu Nation RP | NEVER GIVE UP",
-    "players": 13,
-    "max_players": 50,
-    "gamemode": "SNRP V1.0",
-    "version": "0.3.7-R2",
-    "language": "Francais"
-  },
-  {
-    "ip": "89.42.88.217",
+    "ip": "80.66.82.196",
     "port": 7777,
-    "hostname": "ALGERIA CITY ROLEPLAY [S11]",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "ANDROID - PC[S11]",
-    "version": "0.3.7-R2",
-    "language": "English/Tagalog"
-  },
-  {
-    "ip": "51.79.55.57",
-    "port": 7777,
-    "hostname": "Shared Roleplay [rol.shared-mp.es]",
-    "players": 0,
-    "max_players": 500,
-    "gamemode": "SRP - v0.60.8b Espaсol",
-    "version": "0.3.7-R2",
-    "language": "Espaсol - Spanish"
-  },
-  {
-    "ip": "185.169.134.238",
-    "port": 7777,
-    "hostname": "Advance RolePlay Green | X2 Exp",
-    "players": 96,
-    "max_players": 1000,
-    "gamemode": "Advance RP",
-    "version": "omp 1.6.7.3218",
-    "language": "Russian"
-  },
-  {
-    "ip": "185.239.238.149",
-    "port": 7777,
-    "hostname": "Dreamworld Roleplay | Double EXP",
-    "players": 294,
-    "max_players": 400,
-    "gamemode": "DWRPG v16.2",
-    "version": "omp 1.3.1.2748",
-    "language": "EN"
-  },
-  {
-    "ip": "34.231.191.151",
-    "port": 7777,
-    "hostname": ".::[0.3.7] Red Zone [Espaсol DM/Race/Freeroam]::.",
-    "players": 0,
-    "max_players": 99,
-    "gamemode": "Espaсol DM/Freeroam/Race/Red Zone",
-    "version": "omp 1.4.0.2783",
-    "language": "Espaсol / Latino"
-  },
-  {
-    "ip": "80.66.82.163",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / FIRE [Amazing Online]",
-    "players": 675,
+    "hostname": "AMAZING-RP.com / SILVER [Amazing Online]",
+    "players": 649,
     "max_players": 1000,
     "gamemode": "RolePlay [3.8.3]",
     "version": "",
-    "language": "06:06:08 [3.8.3]"
-  },
-  {
-    "ip": "51.89.188.191",
-    "port": 7777,
-    "hostname": "|  BTTDM Zombie Survival (0.3.7)  |",
-    "players": 21,
-    "max_players": 80,
-    "gamemode": "BTTDM Zombie",
-    "version": "0.3.7-R2",
-    "language": "Missing island"
-  },
-  {
-    "ip": "185.71.66.21",
-    "port": 7775,
-    "hostname": "Absolute RP | X3 опыт работы | Lithium",
-    "players": 227,
-    "max_players": 1000,
-    "gamemode": "RPG/RolePlay/RP",
-    "version": "",
-    "language": "Russian/Русский/русский"
-  },
-  {
-    "ip": "144.217.174.214",
-    "port": 1377,
-    "hostname": "Brasil Conduta RP",
-    "players": 0,
-    "max_players": 30,
-    "gamemode": "Unknown",
-    "version": "omp 1.5.8.3079",
-    "language": "Portugues PT-BR"
-  },
-  {
-    "ip": "82.65.202.73",
-    "port": 7777,
-    "hostname": "The Matrix™ Stunting© - NEW GANG UPDATE!!!",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "Stunt/Drift/Race/DM",
-    "version": "omp 1.3.1.2778",
-    "language": "English/Russian/French"
-  },
-  {
-    "ip": "194.147.32.8",
-    "port": 7777,
-    "hostname": "РУССКИЙ ДРИФТ СЕРВЕР ЗАХОДИ [0.3.7]",
-    "players": 1,
-    "max_players": 50,
-    "gamemode": "Russian-Drift (ren)",
-    "version": "",
-    "language": "Russian"
-  },
-  {
-    "ip": "51.255.197.206",
-    "port": 7777,
-    "hostname": "[PrimeTurk CnR] - Cops And Robbers | Multi-Lang - PC/Mobile",
-    "players": 1,
-    "max_players": 987,
-    "gamemode": "Cops And Robbers",
-    "version": "omp 1.6.7.3218",
-    "language": "TR/EN/ES/PT/RU/PL/RO/DE"
-  },
-  {
-    "ip": "51.91.91.91",
-    "port": 7777,
-    "hostname": "• World Drift Mobile | Tolkes | Nagao •",
-    "players": 11,
-    "max_players": 50,
-    "gamemode": "Classic, Drift",
-    "version": "0.3.7-R2",
-    "language": "English/Russian"
-  },
-  {
-    "ip": "80.66.82.193",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / YELLOW [Amazing Online]",
-    "players": 829,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:10 [3.8.3]"
-  },
-  {
-    "ip": "195.18.27.226",
-    "port": 2222,
-    "hostname": "Way of Life RP [X2 DONATE] [ADM/LID]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Russia/RP/RPG/RolePlay",
-    "version": "0.3.7-R2",
-    "language": "Russian/Русский"
-  },
-  {
-    "ip": "51.254.178.238",
-    "port": 7777,
-    "hostname": "[ENG] Valrise RPG [Android/PC]",
-    "players": 107,
-    "max_players": 349,
-    "gamemode": "Valrise RPG V3 (RP/CNR/DM/FREEROAM)",
-    "version": "omp 1.6.7.3218",
-    "language": "EN"
-  },
-  {
-    "ip": "31.56.81.15",
-    "port": 7777,
-    "hostname": "[M] Macedonia RPG | www.mrp.mk | Restarted",
-    "players": 84,
-    "max_players": 600,
-    "gamemode": "M:RPG Winter v3.5.3",
-    "version": "omp 1.5.8.3079",
-    "language": "Macedonian"
+    "language": "06:06:11 [3.8.3]"
   },
   {
     "ip": "103.195.101.212",
     "port": 40013,
-    "hostname": "Los Colombianos Roleplay - Juego De Roll",
+    "hostname": "Los Colombianos Roleplay - Soporte Activo",
     "players": 0,
     "max_players": 200,
     "gamemode": "LC-RP v6.2",
@@ -240,344 +560,34 @@
     "language": "Espaсol - Spanish"
   },
   {
-    "ip": "46.224.77.130",
-    "port": 7676,
-    "hostname": "Survival DayZ   The Lost World",
-    "players": 2,
-    "max_players": 80,
-    "gamemode": "Zombie/Dayz/Survival/Freeroam",
-    "version": "0.3.7-R2",
-    "language": "EN/ES/PTBR"
-  },
-  {
-    "ip": "91.134.166.76",
-    "port": 7777,
-    "hostname": "Play on 91.134.166.76:8085 for a free lollypop",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "Zombies Vs Humans (v9.0)",
-    "version": "omp 1.4.0.2783",
-    "language": "English/Espaсol (EN/ES/BR/RU)"
-  },
-  {
-    "ip": "151.242.227.111",
-    "port": 7777,
-    "hostname": "Brasil Roleplay Oficial #1 | discord.gg/brasilrp",
-    "players": 326,
-    "max_players": 900,
-    "gamemode": "RP | BRP #1 Android",
-    "version": "omp 1.6.7.3218",
-    "language": "Portugues PT/BR"
-  },
-  {
-    "ip": "192.95.19.107",
-    "port": 7777,
-    "hostname": "(ESP) Servidor de practicas en Android·PC",
-    "players": 12,
-    "max_players": 1000,
-    "gamemode": "Practicas en Espaсol",
-    "version": "0.3.7-R2",
-    "language": "Espaсol | Spanish"
-  },
-  {
-    "ip": "51.254.130.14",
-    "port": 7777,
-    "hostname": "Convoy Trucking [X-Mas Event]",
-    "players": 4,
-    "max_players": 100,
-    "gamemode": "Convoy Trucking 3.6.6",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "213.32.120.180",
-    "port": 7777,
-    "hostname": "Adrenaline DM | RACE • DERBY • DRIFT • GG • ZM",
-    "players": 0,
-    "max_players": 30,
-    "gamemode": "DM/Race/Drift/Derby/RPG",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "135.148.159.205",
-    "port": 7777,
-    "hostname": "[BRASIL] WAR EM LAS VEGAS | MINIGAMES / PVP |",
-    "players": 25,
-    "max_players": 529,
-    "gamemode": "Brasil PvP/DM/Minigames/CnR",
-    "version": "0.3.7-R3",
-    "language": "Portuguкs - Brasil (PT-BR)"
-  },
-  {
-    "ip": "51.83.174.78",
-    "port": 7777,
-    "hostname": "..::[RP]GameWorld::.. [CLASSIC] (RUS) (x2)",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "new ip: 194.147.32.211:7777",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "149.56.80.133",
-    "port": 7777,
-    "hostname": "FZ DeathMatch [DM] En Espaсol",
-    "players": 12,
-    "max_players": 120,
-    "gamemode": "FZ:DM v5.5 - DM en espaсol",
-    "version": "0.3.7-R3",
-    "language": "Espaсol - Spanish"
-  },
-  {
-    "ip": "193.106.248.215",
-    "port": 4050,
-    "hostname": ".: Zona America del Sur FreeRoam :. (Android/PC)",
-    "players": 2,
-    "max_players": 140,
-    "gamemode": "Freeroam/DM/Derby/Race",
-    "version": "omp 1.6.7.3218",
-    "language": "Espaсol-v2.1.5"
-  },
-  {
-    "ip": "45.144.155.103",
-    "port": 7786,
-    "hostname": "[BG] Drift Power [0.3.7]",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "DP v4.6",
-    "version": "0.3.7-R2",
-    "language": "Bulgarian"
-  },
-  {
-    "ip": "135.148.49.166",
-    "port": 7777,
-    "hostname": "SuperDanova | Roleplay 1 en espaсol (EXP x2)",
-    "players": 19,
-    "max_players": 500,
-    "gamemode": "Roleplay en espaсol",
-    "version": "0.3.7-R3",
-    "language": "Espaсol / Spanish"
-  },
-  {
     "ip": "31.59.58.187",
     "port": 7777,
-    "hostname": "[PMS] Polski Mega Serwer - Zimowe Igrzyska 18:00",
-    "players": 66,
+    "hostname": "[PMS] POLSKI MEGA SERWER - samp.gg",
+    "players": 70,
     "max_players": 100,
     "gamemode": "DM/RPG",
-    "version": "omp 1.6.7.3229",
+    "version": "omp 1.6.7.3230",
     "language": "Polski/Polish/English (PL/EN)"
   },
   {
-    "ip": "2.26.49.117",
-    "port": 7788,
-    "hostname": "Arizona rp NEW",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "Arizona-Rp",
-    "version": "0.3.7-R2",
-    "language": "Russia"
-  },
-  {
-    "ip": "45.154.98.154",
-    "port": 8881,
-    "hostname": "GOLDEN VIBE CITY Roleplay || S3",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "GV 0.3",
-    "version": "0.3.7-R2",
-    "language": "ARBIC/English"
-  },
-  {
-    "ip": "185.169.134.100",
+    "ip": "151.241.103.135",
     "port": 7777,
-    "hostname": "- Excellent Dreams Role Play | x2 PayDay",
-    "players": 292,
-    "max_players": 500,
-    "gamemode": "« ED:RP »",
-    "version": "0.3.7-R2",
-    "language": "Georgian"
-  },
-  {
-    "ip": "202.61.198.12",
-    "port": 7777,
-    "hostname": "[ENG|GER] Street Bizz [v1.1.0]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "FreeroamDMRaceStuntDerbyGungam",
-    "version": "0.3.7-R3",
-    "language": "English, German"
-  },
-  {
-    "ip": "91.134.166.76",
-    "port": 8085,
-    "hostname": "..::!! Stunt Earth !!::.. [PC/Android] | EN/ES/BR/RU/IN",
-    "players": 14,
-    "max_players": 73,
-    "gamemode": "Stunt-Race-Drift-Dm-FreeRoam",
-    "version": "omp 1.6.7.3218",
-    "language": "English/Espaсol/BR/Russian/Indonesian"
-  },
-  {
-    "ip": "5.57.37.97",
-    "port": 7777,
-    "hostname": "Royal Game: RPG Server",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Royal:RPG v1.8",
-    "version": "0.3.7-R2",
-    "language": "IR-FA~US-EN"
-  },
-  {
-    "ip": "79.137.14.188",
-    "port": 7777,
-    "hostname": "Catalin RolePlay | GM UnPlayer | Catalin.es",
-    "players": 0,
-    "max_players": 500,
-    "gamemode": "Crea tu historia - RP v2.1",
-    "version": "0.3.7-R2",
-    "language": "Spanish"
-  },
-  {
-    "ip": "194.147.32.55",
-    "port": 7777,
-    "hostname": "Русский дрифт сервер-1 [0.3.7]",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "Drift non-DM Server",
-    "version": "",
-    "language": "Russian"
-  },
-  {
-    "ip": "193.122.0.178",
-    "port": 7777,
-    "hostname": "[RPG] Plastilino Project -> PLASTILINO.TK <-",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Plastilino Role Play",
-    "version": "omp 1.4.0.2783",
-    "language": "UKR, RUS, ENG"
-  },
-  {
-    "ip": "94.23.145.137",
-    "port": 7776,
-    "hostname": "В                UIF - United Islands Freeroam",
-    "players": 142,
-    "max_players": 1000,
-    "gamemode": "UIF build 157",
-    "version": "omp 1.5.8.3170",
-    "language": "English"
-  },
-  {
-    "ip": "51.178.185.231",
-    "port": 7777,
-    "hostname": "Balkan Elite | NOVA IP: 135.125.129.9:7777",
-    "players": 0,
+    "hostname": "Rpg.GoldEagle.Ro - Updates: Tower + Laboratory",
+    "players": 13,
     "max_players": 200,
-    "gamemode": "© BE v7.4.2 by PaulC",
-    "version": "0.3.7-R2",
-    "language": "HRV-BIH-SRB"
+    "gamemode": "EAGLE GM 21/12/2026",
+    "version": "omp 1.6.7.3218",
+    "language": "RO/EN"
   },
   {
-    "ip": "194.147.32.44",
+    "ip": "46.174.51.253",
     "port": 7777,
-    "hostname": "••••••••• Unicorn Server •••••••••",
+    "hostname": "[0.3.7]•°Русский•°•Night•°•Game°•[LagShot]",
     "players": 0,
     "max_players": 50,
-    "gamemode": "••• DM/DRIFT/RPG •••",
-    "version": "0.3.7-R3",
-    "language": "Russian/English"
-  },
-  {
-    "ip": "198.50.156.231",
-    "port": 7777,
-    "hostname": "(ESP) SampDroid | Chat de Voz en Android·PC",
-    "players": 19,
-    "max_players": 1000,
-    "gamemode": "Chat de Voz en Espaсol",
+    "gamemode": "DM/TDM/Race/Drift/Stunt",
     "version": "0.3.7-R2",
-    "language": "Espaсol | Spanish"
-  },
-  {
-    "ip": "185.207.214.114",
-    "port": 7777,
-    "hostname": "Exsellent Role Play",
-    "players": 133,
-    "max_players": 1000,
-    "gamemode": "Exsellent RP",
-    "version": "",
-    "language": "Russian"
-  },
-  {
-    "ip": "198.50.207.186",
-    "port": 7777,
-    "hostname": "[ES] •|    Dixel Roleplay    |• ЎSistemas Unicos!",
-    "players": 12,
-    "max_players": 590,
-    "gamemode": "RP Espaсol v13.4.0",
-    "version": "0.3.7-R2",
-    "language": "Espaсol - Spanish"
-  },
-  {
-    "ip": "147.135.91.184",
-    "port": 7777,
-    "hostname": "Los Santos - Juego de Rol [samp.ls-rp.es]",
-    "players": 0,
-    "max_players": 400,
-    "gamemode": "Unknown",
-    "version": "0.3.7-R2",
-    "language": "Spanish"
-  },
-  {
-    "ip": "51.79.37.125",
-    "port": 7777,
-    "hostname": "FZ Roleplay [S1] Rol en espaсol",
-    "players": 897,
-    "max_players": 899,
-    "gamemode": "FZ:RP v5.06 - Rol en espaсol",
-    "version": "0.3.7",
-    "language": "Espaсol - Spanish"
-  },
-  {
-    "ip": "172.96.172.126",
-    "port": 7807,
-    "hostname": "GTA Multigames v6.13 | MAS MALETEROS!! ZRP",
-    "players": 0,
-    "max_players": 10,
-    "gamemode": "Zombie RP TDM Rol Survival FR",
-    "version": "0.3.7-R2",
-    "language": "ES EN BR RU"
-  },
-  {
-    "ip": "51.75.131.194",
-    "port": 7777,
-    "hostname": "Mike's Cops and Robbers [XMAS]",
-    "players": 16,
-    "max_players": 103,
-    "gamemode": "Mike's Cops and Robbers",
-    "version": "0.3.7-R2 | 2.3.7 R4",
-    "language": "English"
-  },
-  {
-    "ip": "172.96.143.140",
-    "port": 7777,
-    "hostname": "Rock Rol NAVIDAD [ES] (Android/PC)",
-    "players": 0,
-    "max_players": 498,
-    "gamemode": "Rock RP B.2.5",
-    "version": "omp 1.6.7.3218",
-    "language": "Espanol"
-  },
-  {
-    "ip": "31.58.143.170",
-    "port": 7777,
-    "hostname": "Crystal Pride | We will comeback",
-    "players": 379,
-    "max_players": 700,
-    "gamemode": "CPRP Dominator",
-    "version": "omp 1.4.0.2783",
-    "language": "Indonesia/English"
+    "language": "Россия"
   },
   {
     "ip": "178.105.242.191",
@@ -590,284 +600,64 @@
     "language": "All Languages"
   },
   {
-    "ip": "95.183.12.211",
+    "ip": "51.91.91.91",
     "port": 7777,
-    "hostname": "Award RolePlay | ЗБТ",
-    "players": 0,
-    "max_players": 500,
-    "gamemode": "Award RolePlay",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "185.71.66.21",
-    "port": 7774,
-    "hostname": "Absolute RP | X3 опыт работы | Aurum",
-    "players": 224,
-    "max_players": 1000,
-    "gamemode": "RP/RPG/RolePlay",
-    "version": "0.3.7-R2",
-    "language": "Russian/Русский/русский"
-  },
-  {
-    "ip": "91.211.244.140",
-    "port": 7777,
-    "hostname": "GTALG.LT || Sventinis. Dovanos",
+    "hostname": "• World Drift Mobile | Дрифт трассы | Nagao •",
     "players": 12,
-    "max_players": 200,
-    "gamemode": "# LG.24.07",
-    "version": "omp 1.3.1.2748",
-    "language": "LTU"
-  },
-  {
-    "ip": "217.106.106.21",
-    "port": 7777,
-    "hostname": "B-O | C - 1 (#21) Moscow",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "build 1.6 / app 177",
+    "max_players": 50,
+    "gamemode": "Space, UFO, Drift",
     "version": "0.3.7-R2",
-    "language": "Russian"
+    "language": "English/Russian"
   },
   {
-    "ip": "185.169.134.67",
-    "port": 7777,
-    "hostname": "Evolve-Rp.Ru | Server: Saint-Louis | x2 PayDay",
-    "players": 974,
-    "max_players": 1000,
-    "gamemode": "Evolve-Rp.Ru Russia",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "51.178.191.128",
-    "port": 7777,
-    "hostname": "[OS] Old-School RP | Super Deal: Svi poslovi",
-    "players": 34,
-    "max_players": 200,
-    "gamemode": "OS:RP v9.0 by Brajant",
-    "version": "0.3.7-R2",
-    "language": "OS Republic"
-  },
-  {
-    "ip": "46.174.50.46",
-    "port": 7793,
-    "hostname": "[0.3.7] RUSSIAN DRIFT+ DM | 2017-2026 • SDD",
-    "players": 5,
+    "ip": "51.83.49.125",
+    "port": 21251,
+    "hostname": "AFRICA ROLEPLAY",
+    "players": 1,
     "max_players": 100,
-    "gamemode": "DRIFT • DM v3.0.3,1*",
+    "gamemode": "HOSTED BY V1",
     "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "185.71.66.21",
-    "port": 7777,
-    "hostname": "Absolute DM Play | GTA-SAMP.COM",
-    "players": 81,
-    "max_players": 1000,
-    "gamemode": "RP/RPG/DM/Race/Drift",
-    "version": "0.3.7-R2",
-    "language": "Russian/Русский/русский"
-  },
-  {
-    "ip": "94.72.112.4",
-    "port": 8888,
-    "hostname": "[ESP]NeaYork RolePlay |Negocios Privados|",
-    "players": 0,
-    "max_players": 500,
-    "gamemode": "Roleplay en Espaol",
-    "version": "0.3.7-R2",
-    "language": "Espaol - Spanish"
+    "language": "English"
   },
   {
     "ip": "185.169.134.83",
     "port": 7777,
     "hostname": "|              Trinity RPG              |",
-    "players": 22,
+    "players": 17,
     "max_players": 500,
     "gamemode": "Trinity GM RPG - 70079f2c",
     "version": "0.3.7-R2",
     "language": "Russian"
   },
   {
-    "ip": "185.105.90.107",
-    "port": 4327,
-    "hostname": "SampRp | lvl kk Hotel",
+    "ip": "82.65.202.73",
+    "port": 7777,
+    "hostname": "The Matrix™ Stunting© - NEW GANG UPDATE!!!",
     "players": 0,
-    "max_players": 100,
-    "gamemode": "«Samp-RP»",
-    "version": "0.3.7-R2",
-    "language": "Russian"
+    "max_players": 1000,
+    "gamemode": "Stunt/Drift/Race/DM",
+    "version": "omp 1.3.1.2778",
+    "language": "English/Russian/French"
   },
   {
-    "ip": "161.104.34.45",
+    "ip": "104.234.180.88",
     "port": 7777,
-    "hostname": "CrimeGTA Roleplay",
-    "players": 6,
-    "max_players": 992,
-    "gamemode": "CrimeGTA.com",
-    "version": "omp 1.6.7.3218",
-    "language": "ru-RU"
-  },
-  {
-    "ip": "45.81.254.191",
-    "port": 7777,
-    "hostname": "LSG | Grinding RP Free VIP | Play in browser: swedencode.com",
-    "players": 0,
-    "max_players": 599,
-    "gamemode": "LSG #2.1.151 [EN]",
-    "version": "omp 1.6.7.3218",
-    "language": "EN, RU, LT +4"
-  },
-  {
-    "ip": "151.243.226.15",
-    "port": 7777,
-    "hostname": "Xlantis Roleplay [OMP]",
-    "players": 66,
+    "hostname": "** GTA: Philippine Reality Roleplay",
+    "players": 35,
     "max_players": 350,
-    "gamemode": "XRP: V1.0.0",
+    "gamemode": "PHR-RP v5.5.500",
     "version": "omp 1.6.7.3218",
-    "language": "Malayalam/English"
+    "language": "English/Filipino"
   },
   {
-    "ip": "46.174.50.223",
-    "port": 7777,
-    "hostname": "•   С Е К Т О Р 2   •  ВЫЖИВАНИЕ  •",
-    "players": 155,
-    "max_players": 500,
-    "gamemode": "• Survival RPG •",
-    "version": "0.3.7-R2",
-    "language": "• ЗОМБИ •"
-  },
-  {
-    "ip": "51.89.188.190",
-    "port": 7777,
-    "hostname": "BlackTurbo's World of CandyGirl's Fun!",
-    "players": 3,
-    "max_players": 100,
-    "gamemode": "BTTDM~RP - Freeroam/DM",
-    "version": "omp 1.4.0.2783",
-    "language": "English/Any"
-  },
-  {
-    "ip": "185.9.145.160",
-    "port": 7777,
-    "hostname": "[0.3.7]                        wellsuch DRIFT",
-    "players": 3,
-    "max_players": 50,
-    "gamemode": "DRIFT.RP.TDM.DM.RACE",
-    "version": "0.3.7-R3",
-    "language": "English/Russian"
-  },
-  {
-    "ip": "66.70.220.66",
-    "port": 7777,
-    "hostname": "FZ Roleplay [S3] Ingreso privado",
-    "players": 12,
-    "max_players": 299,
-    "gamemode": "FZ:RP v5.04 - Rol en espaсol",
-    "version": "",
-    "language": "EspaпїЅol - Spanish"
-  },
-  {
-    "ip": "80.66.82.40",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / BLACK [Amazing Online]",
-    "players": 920,
+    "ip": "185.71.66.21",
+    "port": 7775,
+    "hostname": "Absolute Role Play | Lithium (Рекомендуется)",
+    "players": 135,
     "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:10 [3.8.3]"
-  },
-  {
-    "ip": "89.176.226.190",
-    "port": 7777,
-    "hostname": "[SK]Minihry",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "Minigames - Race",
+    "gamemode": "RPG/RolePlay/RP",
     "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "79.143.29.88",
-    "port": 7777,
-    "hostname": "Premier Role Play [SAMP с русским городом]",
-    "players": 0,
-    "max_players": 300,
-    "gamemode": "Premier RP v7.3.7b",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "87.98.244.30",
-    "port": 7777,
-    "hostname": "Optimized PvP Cops Gangs [ TFE ]         ",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Freeroam",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "51.254.139.153",
-    "port": 7777,
-    "hostname": "[0.3.7/DL] MovieServer Reloaded",
-    "players": 46,
-    "max_players": 75,
-    "gamemode": "Movie/Stunt/DM/Race/Freeroam",
-    "version": "omp 1.6.7.3235",
-    "language": "EN"
-  },
-  {
-    "ip": "80.66.71.6",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / ROSE [Amazing Online]",
-    "players": 628,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:09 [3.8.3]"
-  },
-  {
-    "ip": "149.56.252.191",
-    "port": 7777,
-    "hostname": "[BPS] Novo IP: 151.242.227.107:7777",
-    "players": 568,
-    "max_players": 500,
-    "gamemode": "Shox",
-    "version": "0.3.7",
-    "language": "Portuguese"
-  },
-  {
-    "ip": "15.204.150.150",
-    "port": 7777,
-    "hostname": "GTA NewGamers #1 | Florida RP | PayDay X4",
-    "players": 366,
-    "max_players": 1000,
-    "gamemode": "RP - ESP - [PC/Android]",
-    "version": "0.3.7-R2",
-    "language": "ESP v6.2.141"
-  },
-  {
-    "ip": "45.126.208.16",
-    "port": 7777,
-    "hostname": "NOVO IP: 188.220.174.177",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Mudamos de IP",
-    "version": "0.3.7-R2",
-    "language": "\"Portugues | Brasil\""
-  },
-  {
-    "ip": "158.69.152.89",
-    "port": 7777,
-    "hostname": "(ESP) SampDroid | RolePlay en Android·PC | VOZ",
-    "players": 44,
-    "max_players": 1000,
-    "gamemode": "RolePlay en Espaсol",
-    "version": "0.3.7-R2",
-    "language": "Espaсol | Spanish"
+    "language": "Russian/Русский/русский"
   },
   {
     "ip": "144.217.174.213",
@@ -880,34 +670,54 @@
     "language": "Espaсol - Spanish"
   },
   {
-    "ip": "195.18.27.226",
-    "port": 1383,
-    "hostname": "San Fierro Stories | Medium RP",
-    "players": 0,
-    "max_players": 70,
-    "gamemode": "SFS 26.12.152",
+    "ip": "5.252.33.202",
+    "port": 7777,
+    "hostname": "Samp-Rp.Ru Legacy",
+    "players": 283,
+    "max_players": 1000,
+    "gamemode": "Samp-Rp.Ru Russia",
     "version": "0.3.7-R2",
-    "language": "Russian | Ukrainian"
+    "language": "Russian"
   },
   {
-    "ip": "213.32.6.232",
-    "port": 7777,
-    "hostname": "              Horizon Roleplay [hzgaming.net]",
-    "players": 123,
-    "max_players": 500,
-    "gamemode": "HZ:RP v2.4.47(z)",
+    "ip": "188.165.192.24",
+    "port": 9951,
+    "hostname": "ROCK'S FR/RP SERVER [Ultra-H.com]",
+    "players": 0,
+    "max_players": 30,
+    "gamemode": "FR/RP",
     "version": "0.3.7-R2",
     "language": "English"
   },
   {
-    "ip": "217.144.184.90",
+    "ip": "185.239.238.149",
     "port": 7777,
-    "hostname": "Русский дрифт + DM сервер-1 [0.3.7]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Drift + DM Server",
-    "version": "omp 1.5.8.3079",
-    "language": "Russian"
+    "hostname": "Dreamworld Macedonia | Roleplay",
+    "players": 205,
+    "max_players": 400,
+    "gamemode": "DWRPG v16.2",
+    "version": "omp 1.3.1.2748",
+    "language": "EN"
+  },
+  {
+    "ip": "185.71.66.21",
+    "port": 7774,
+    "hostname": "Absolute Role Play | Aurum | GTA-SAMP.COM",
+    "players": 133,
+    "max_players": 1000,
+    "gamemode": "RP/RPG/RolePlay",
+    "version": "0.3.7-R2",
+    "language": "Russian/Русский/русский"
+  },
+  {
+    "ip": "149.56.80.133",
+    "port": 7777,
+    "hostname": "FZ DeathMatch [DM] En Espaсol",
+    "players": 10,
+    "max_players": 120,
+    "gamemode": "FZ:DM v5.5 - DM en espaсol",
+    "version": "0.3.7-R3",
+    "language": "Espaсol - Spanish"
   },
   {
     "ip": "37.143.8.138",
@@ -920,84 +730,814 @@
     "language": "En/Es/Pt/Ar/Ru"
   },
   {
-    "ip": "51.83.189.15",
+    "ip": "153.76.163.45",
     "port": 7777,
-    "hostname": "Rolex City Roleplay | S8",
-    "players": 14,
-    "max_players": 250,
-    "gamemode": "RLXS8",
+    "hostname": "[RU] Porttown SAMP | ОБТ",
+    "players": 0,
+    "max_players": 60,
+    "gamemode": "Porttown v0.8.0",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "51.83.172.144",
+    "port": 4052,
+    "hostname": "[UA/RU/ENG] Renaissance DM ~ Old School style",
+    "players": 0,
+    "max_players": 25,
+    "gamemode": "R:DM+RPG / Season 2 [1.4]",
     "version": "omp 1.5.8.3079",
+    "language": "English, Russian, Ukrainian"
+  },
+  {
+    "ip": "91.121.237.129",
+    "port": 7777,
+    "hostname": "OnlySAMP - Freeroam/Roleplay",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "Freeroam/Roleplay",
+    "version": "0.3.7-R2",
     "language": "English"
   },
   {
-    "ip": "46.174.54.184",
+    "ip": "51.255.197.206",
     "port": 7777,
-    "hostname": "•   С Е К Т О Р   •  МАГИЯ  •",
-    "players": 241,
+    "hostname": "[PrimeTurk CnR] - Cops And Robbers | Multi-Lang - PC/Mobile",
+    "players": 2,
+    "max_players": 991,
+    "gamemode": "Cops And Robbers",
+    "version": "omp 1.6.7.3218",
+    "language": "TR/EN/ES/PT/RU/PL/RO/DE"
+  },
+  {
+    "ip": "51.254.139.153",
+    "port": 7777,
+    "hostname": "[0.3.7/DL] MovieServer Reloaded",
+    "players": 38,
+    "max_players": 75,
+    "gamemode": "Movie/Stunt/DM/Race/Freeroam",
+    "version": "omp 1.6.7.3235",
+    "language": "EN"
+  },
+  {
+    "ip": "95.183.12.211",
+    "port": 7777,
+    "hostname": "Award RolePlay | ЗБТ",
+    "players": 1,
     "max_players": 500,
-    "gamemode": "••• MMORPG •••",
+    "gamemode": "Award RolePlay",
     "version": "0.3.7-R2",
-    "language": "• ДЕМОНЫ •"
+    "language": "Russian"
   },
   {
-    "ip": "178.32.234.17",
-    "port": 7777,
-    "hostname": "[ENG] WTLS 3 - Christmas bonuses",
-    "players": 78,
-    "max_players": 300,
-    "gamemode": "Freeroam RP Cops Race Gangs",
+    "ip": "185.71.66.21",
+    "port": 7772,
+    "hostname": "Absolute Role Play | Titanium | GTA-SAMP.COM",
+    "players": 198,
+    "max_players": 1000,
+    "gamemode": "RPG/RolePlay/RP",
     "version": "0.3.7-R2",
-    "language": "English"
+    "language": "Russian/Русский/русский"
+  },
+  {
+    "ip": "82.208.16.224",
+    "port": 7778,
+    "hostname": "[CZ/SK] Game4Fun.eu Party Server - Realny ostrov",
+    "players": 2,
+    "max_players": 78,
+    "gamemode": "Realny Ostrov v6.1.7",
+    "version": "0.3.7-R2",
+    "language": "Czech/Slovak"
   },
   {
     "ip": "151.241.103.4",
     "port": 7777,
     "hostname": "Sh City | S2",
-    "players": 102,
-    "max_players": 250,
+    "players": 54,
+    "max_players": 246,
     "gamemode": "SH: S2",
     "version": "omp 1.6.7.3218",
     "language": "EN"
   },
   {
+    "ip": "66.70.160.240",
+    "port": 7777,
+    "hostname": "[ES/RP] Gotham City — Crea tu historia [XP x2]",
+    "players": 10,
+    "max_players": 300,
+    "gamemode": "Roleplay en espaсol",
+    "version": "omp 1.6.7.3218",
+    "language": "Espaсol"
+  },
+  {
+    "ip": "198.50.207.186",
+    "port": 7777,
+    "hostname": "[ES] •|    Dixel Roleplay    |• ЎSistemas Unicos!",
+    "players": 11,
+    "max_players": 590,
+    "gamemode": "RP Espaсol v13.4.0",
+    "version": "0.3.7-R2",
+    "language": "Espaсol - Spanish"
+  },
+  {
+    "ip": "185.207.214.114",
+    "port": 7777,
+    "hostname": "Exsellent Role Play",
+    "players": 150,
+    "max_players": 1000,
+    "gamemode": "Exsellent RP",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "185.207.214.14",
+    "port": 2961,
+    "hostname": "\b\b\bРуСсКиЙ\b\b\b[СССР_2]\b\b\bСеРвЕр\b\b\b",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "|°•°\bORIGINAL\b°•°|",
+    "version": "0.3.7-R2",
+    "language": "RU/KZ/UA/BY"
+  },
+  {
+    "ip": "51.178.185.231",
+    "port": 7777,
+    "hostname": "Balkan Elite | NOVA IP: 135.125.129.9:7777",
+    "players": 0,
+    "max_players": 200,
+    "gamemode": "© BE v7.4.2 by PaulC",
+    "version": "0.3.7-R2",
+    "language": "HRV-BIH-SRB"
+  },
+  {
+    "ip": "94.23.145.137",
+    "port": 7776,
+    "hostname": "В                UIF - United Islands Freeroam",
+    "players": 125,
+    "max_players": 1000,
+    "gamemode": "UIF build 157",
+    "version": "omp 1.5.8.3170",
+    "language": "English"
+  },
+  {
+    "ip": "45.144.155.103",
+    "port": 7786,
+    "hostname": "[BG] Drift Power [0.3.7]",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "DP v4.6",
+    "version": "0.3.7-R2",
+    "language": "Bulgarian"
+  },
+  {
+    "ip": "185.207.214.14",
+    "port": 5541,
+    "hostname": "« FANTASY RP | Pulsar » | BONUS | t.me/fnts_rp",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "RolePlay",
+    "version": "0.3.7-R2",
+    "language": "All"
+  },
+  {
+    "ip": "51.83.49.125",
+    "port": 16448,
+    "hostname": "Sunu Nation RP | NEVER GIVE UP",
+    "players": 15,
+    "max_players": 50,
+    "gamemode": "SNRP V1.0",
+    "version": "0.3.7-R2",
+    "language": "Francais"
+  },
+  {
+    "ip": "89.176.226.190",
+    "port": 7777,
+    "hostname": "[SK]Minihry",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "Minigames - Race",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "137.22.146.121",
+    "port": 7777,
+    "hostname": "AKe-RP | Ламповый самп | PC/Mobile",
+    "players": 2,
+    "max_players": 50,
+    "gamemode": "AKe-RP v1.3.3.7",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "45.144.155.9",
+    "port": 7796,
+    "hostname": "[-- INTENSE --][> GANG-WARS <][- BG -]",
+    "players": 14,
+    "max_players": 100,
+    "gamemode": "INTENSE 1.9 RC1",
+    "version": "0.3.7-R2",
+    "language": "Bulgarian"
+  },
+  {
+    "ip": "31.220.43.211",
+    "port": 7777,
+    "hostname": "[HUN] San Fierro TDM by LSW",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "San Fierro TDM - SFTDM v5.1.1",
+    "version": "0.3.7-R2",
+    "language": "Hungarian,magyar"
+  },
+  {
+    "ip": "144.217.10.170",
+    "port": 7777,
+    "hostname": "OZ Roleplay [ES] Rol en espaсol",
+    "players": 1,
+    "max_players": 200,
+    "gamemode": "OZ:RP v2.00",
+    "version": "0.3.7-R2",
+    "language": "Espaсol - Spanish"
+  },
+  {
+    "ip": "89.42.88.217",
+    "port": 7777,
+    "hostname": "ALGERIA CITY ROLEPLAY [S11]",
+    "players": 0,
+    "max_players": 1000,
+    "gamemode": "ANDROID - PC[S11]",
+    "version": "0.3.7-R2",
+    "language": "English/Tagalog"
+  },
+  {
+    "ip": "185.169.134.238",
+    "port": 7777,
+    "hostname": "Advance RolePlay | Green Server",
+    "players": 100,
+    "max_players": 1000,
+    "gamemode": "Advance RP",
+    "version": "omp 1.6.7.3218",
+    "language": "Russian"
+  },
+  {
+    "ip": "172.96.143.140",
+    "port": 7777,
+    "hostname": "Bedrock Rol NAVIDAD [ES] (Android/PC)",
+    "players": 1,
+    "max_players": 499,
+    "gamemode": "Bedrock Rol B.2.6",
+    "version": "omp 1.6.7.3218",
+    "language": "Espanol"
+  },
+  {
+    "ip": "142.44.178.195",
+    "port": 7777,
+    "hostname": "Brasil | Dark Street Roleplay | Evento de Natal",
+    "players": 1,
+    "max_players": 250,
+    "gamemode": "DKS-RP: Edition 5",
+    "version": "omp 1.5.8.3217",
+    "language": "Portuguкs - Brasil"
+  },
+  {
+    "ip": "161.104.34.45",
+    "port": 7777,
+    "hostname": "CrimeGTA Roleplay",
+    "players": 1,
+    "max_players": 992,
+    "gamemode": "CrimeGTA.com",
+    "version": "omp 1.6.7.3218",
+    "language": "ru-RU"
+  },
+  {
+    "ip": "46.174.54.184",
+    "port": 7777,
+    "hostname": "•   С Е К Т О Р   •  МАГИЯ  •",
+    "players": 220,
+    "max_players": 500,
+    "gamemode": "••• MMORPG •••",
+    "version": "0.3.7-R2",
+    "language": "• АНГЕЛЫ •"
+  },
+  {
+    "ip": "91.134.166.73",
+    "port": 7000,
+    "hostname": "[0.3.7] <-- X-Gaming Stunting --> /Xmastree",
+    "players": 0,
+    "max_players": 20,
+    "gamemode": "Stunt/Freeroam/Minigames/Dm",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "144.31.156.197",
+    "port": 7777,
+    "hostname": "« FANTASY RP | Nova » | BONUS | t.me/fnts_rp",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "RolePlay",
+    "version": "0.3.7-R2",
+    "language": "All"
+  },
+  {
+    "ip": "91.219.149.29",
+    "port": 1126,
+    "hostname": ".•°•Русский•[eXtreme]•Сервер ™•°•.[0.3.7]",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Drift ¤ Stunt ¤ Dm",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "185.71.66.21",
+    "port": 7773,
+    "hostname": "Absolute Role Play | Chromium | GTA-SAMP.COM",
+    "players": 128,
+    "max_players": 1000,
+    "gamemode": "RPG/RolePlay/RP",
+    "version": "0.3.7-R2",
+    "language": "Russian/Русский/русский"
+  },
+  {
+    "ip": "193.122.0.178",
+    "port": 7777,
+    "hostname": "[RPG] Plastilino Project -> PLASTILINO.TK <-",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Plastilino Role Play",
+    "version": "omp 1.4.0.2783",
+    "language": "UKR, RUS, ENG"
+  },
+  {
+    "ip": "91.134.166.76",
+    "port": 8085,
+    "hostname": "..::!! Stunt Earth !!::.. [PC/Android] | EN/ES/BR/RU/IN",
+    "players": 2,
+    "max_players": 73,
+    "gamemode": "Stunt-Race-Drift-Dm-FreeRoam",
+    "version": "omp 1.6.7.3218",
+    "language": "English/Espaсol/BR/Russian/Indonesian"
+  },
+  {
+    "ip": "194.182.86.217",
+    "port": 7777,
+    "hostname": "CZ/SK | Galaxy - Party | Freeroam, Ukoly, Joby",
+    "players": 0,
+    "max_players": 200,
+    "gamemode": "Galaxy 4.0",
+    "version": "0.3.7-R3",
+    "language": "Czech"
+  },
+  {
+    "ip": "151.241.103.157",
+    "port": 7777,
+    "hostname": "[BE-XMAS] BALKAN EXTAZY | ODRADJEN UNBAN ...",
+    "players": 29,
+    "max_players": 500,
+    "gamemode": "BEXTAZY | v6.1.5 WE",
+    "version": "omp 1.6.7.3218",
+    "language": "Balkan"
+  },
+  {
+    "ip": "158.69.152.89",
+    "port": 7777,
+    "hostname": "(ESP) SampDroid | RolePlay en Android·PC | VOZ",
+    "players": 111,
+    "max_players": 1000,
+    "gamemode": "RolePlay en Espaсol",
+    "version": "",
+    "language": "Espaсol | Spanish"
+  },
+  {
+    "ip": "66.70.203.212",
+    "port": 7777,
+    "hostname": "FZ Roleplay [S1] Rol en espaсol",
+    "players": 897,
+    "max_players": 899,
+    "gamemode": "FZ:RP v5.06 - Rol en espaсol",
+    "version": "0.3.7",
+    "language": "Espaсol - Spanish"
+  },
+  {
+    "ip": "135.148.49.166",
+    "port": 7777,
+    "hostname": "SuperDanova | Roleplay 1 en espaсol (EXP x2)",
+    "players": 16,
+    "max_players": 500,
+    "gamemode": "Roleplay en espaсol",
+    "version": "0.3.7-R3",
+    "language": "Espaсol / Spanish"
+  },
+  {
+    "ip": "194.147.32.211",
+    "port": 7777,
+    "hostname": "..::[RP]GameWorld::.. [CLASSIC] (RUS) (x2)",
+    "players": 29,
+    "max_players": 1000,
+    "gamemode": "The Godfather: LS/SF/LV",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "176.31.198.244",
+    "port": 7777,
+    "hostname": "[ENG] WTLS 2 - Christmas bonuses",
+    "players": 220,
+    "max_players": 400,
+    "gamemode": "Freeroam RP Cops Race Gangs",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
     "ip": "87.228.5.58",
     "port": 7777,
     "hostname": "LTD Freeroam | BONUS: $15000000, 900EXP",
-    "players": 15,
+    "players": 14,
     "max_players": 100,
     "gamemode": "Freeroam | Drift | TDM",
     "version": "0.3.7-R2",
     "language": "English | Russian"
   },
   {
-    "ip": "51.68.126.151",
+    "ip": "66.70.220.66",
     "port": 7777,
-    "hostname": "[open.mp] San Andreas Police Pursuits [Ban Amnesty]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "SA-PP 4.2.1-R1",
-    "version": "omp 1.4.0.2783",
-    "language": "English"
+    "hostname": "FZ Roleplay [S3] Ingreso privado",
+    "players": 14,
+    "max_players": 299,
+    "gamemode": "FZ:RP v5.04 - Rol en espaсol",
+    "version": "",
+    "language": "EspaпїЅol - Spanish"
   },
   {
-    "ip": "5.196.112.105",
-    "port": 7701,
-    "hostname": "• World Drift Mobile | Сходки | Test •",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "Classic, Drift",
-    "version": "0.3.7-R2",
+    "ip": "92.62.251.204",
+    "port": 7777,
+    "hostname": "TRAINING - SANDBOX",
+    "players": 22,
+    "max_players": 500,
+    "gamemode": "TRAINING | SANDBOX | COPCHASE",
+    "version": "omp 1.6.7.3218",
     "language": "English/Russian"
   },
   {
-    "ip": "145.239.150.108",
-    "port": 7778,
-    "hostname": "[BS] Balkan School | Vinewood | V2.9 + WE",
-    "players": 272,
+    "ip": "94.72.112.4",
+    "port": 8888,
+    "hostname": "[ESP]NeaYork RolePlay |Estacionamiento Propio|",
+    "players": 1,
     "max_players": 500,
-    "gamemode": "[BS:RP] V2.9 by Infinity",
+    "gamemode": "Roleplay en Espaol",
     "version": "0.3.7-R2",
-    "language": "Balkanski"
+    "language": "Espaol - Spanish"
+  },
+  {
+    "ip": "185.207.214.14",
+    "port": 2081,
+    "hostname": "Eternal Role Play | Клиент 0.3.7",
+    "players": 0,
+    "max_players": 300,
+    "gamemode": "Russia/RolePlay/RP/RPG",
+    "version": "0.3.7-R2",
+    "language": "Russian/Русский/русский"
+  },
+  {
+    "ip": "45.81.254.191",
+    "port": 8000,
+    "hostname": "SFG.LT | San Fierro Life | Play in browser: swedencode.com",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "SFG.LT #0.2.0[8]",
+    "version": "omp 1.6.7.3218",
+    "language": "EN, RU, LT +4"
+  },
+  {
+    "ip": "79.143.29.88",
+    "port": 7777,
+    "hostname": "Premier Role Play [SAMP с русским городом]",
+    "players": 0,
+    "max_players": 300,
+    "gamemode": "Premier RP v7.3.7b",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "51.254.178.238",
+    "port": 7777,
+    "hostname": "[ENG] Valrise RPG [Android/PC]",
+    "players": 123,
+    "max_players": 381,
+    "gamemode": "Valrise RPG V3 (RP/CNR/DM/FREEROAM)",
+    "version": "omp 1.6.7.3218",
+    "language": "EN"
+  },
+  {
+    "ip": "46.31.77.170",
+    "port": 7777,
+    "hostname": "««• Vegas  Hirsiz Polis Ailemize sende katil V8 •",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Cops And Robbers",
+    "version": "0.3.7-R2",
+    "language": "TurkceTRTurkish"
+  },
+  {
+    "ip": "142.44.213.175",
+    "port": 7777,
+    "hostname": "PartyServer - San Fierro Team Deathmatch",
+    "players": 1,
+    "max_players": 100,
+    "gamemode": "San Fierro: TDM v7.3.2",
+    "version": "omp 1.4.0.2783",
+    "language": "EN"
+  },
+  {
+    "ip": "5.135.24.181",
+    "port": 7777,
+    "hostname": "The Streets 2009 | Games, Jobs, Houses, Goals [2]",
+    "players": 3,
+    "max_players": 40,
+    "gamemode": "Roleplay / Jobs / Games",
+    "version": "omp 1.5.8.3079",
+    "language": "EN / ES / RO / PT"
+  },
+  {
+    "ip": "51.254.130.14",
+    "port": 7777,
+    "hostname": "Convoy Trucking [X-Mas Event]",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Convoy Trucking 3.6.6",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "144.217.174.214",
+    "port": 1377,
+    "hostname": "Brasil Conduta RP",
+    "players": 0,
+    "max_players": 30,
+    "gamemode": "Unknown",
+    "version": "omp 1.5.8.3079",
+    "language": "Portugues PT-BR"
+  },
+  {
+    "ip": "46.174.49.47",
+    "port": 7790,
+    "hostname": "RAISE PROJECT (by Zaebalo)",
+    "players": 0,
+    "max_players": 98,
+    "gamemode": "Test",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "79.137.14.188",
+    "port": 7777,
+    "hostname": "Catalin RolePlay | GM UnPlayer | Catalin.es",
+    "players": 0,
+    "max_players": 500,
+    "gamemode": "Crea tu historia - RP v2.1",
+    "version": "0.3.7-R2",
+    "language": "Spanish"
+  },
+  {
+    "ip": "194.147.32.8",
+    "port": 7777,
+    "hostname": "РУССКИЙ ДРИФТ СЕРВЕР ЗАХОДИ [0.3.7]",
+    "players": 1,
+    "max_players": 50,
+    "gamemode": "Russian-Drift (ren)",
+    "version": "",
+    "language": "Russian"
+  },
+  {
+    "ip": "194.147.32.40",
+    "port": 7777,
+    "hostname": "[SAB] CW/Training Server [0.3.7 | Lagshot]",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "BattleSpirit v12.8.1",
+    "version": "0.3.7-R2",
+    "language": "Multilanguage"
+  },
+  {
+    "ip": "5.83.43.171",
+    "port": 7777,
+    "hostname": "Infinite Stuntage | v7.5 - Gangs/Jobs/Quest ++ !",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Stunt/Race/DM/Gangs/Freeroam",
+    "version": "0.3.7-R2",
+    "language": "Romana/English"
+  },
+  {
+    "ip": "80.66.82.41",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / SKY [Amazing Online]",
+    "players": 872,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:10 [3.8.3]"
+  },
+  {
+    "ip": "46.224.77.130",
+    "port": 7676,
+    "hostname": "Survival DayZ   The Lost World",
+    "players": 1,
+    "max_players": 80,
+    "gamemode": "Zombie/Dayz/Survival/Freeroam",
+    "version": "0.3.7-R2",
+    "language": "EN/ES/PTBR"
+  },
+  {
+    "ip": "185.53.130.171",
+    "port": 1337,
+    "hostname": "[XPS] - {0.3.7-R2} Xtreme Paradise Stunters - O.o",
+    "players": 0,
+    "max_players": 200,
+    "gamemode": "Stunt|Race|DM|Drift",
+    "version": "0.3.7-R2",
+    "language": "English"
+  },
+  {
+    "ip": "45.154.98.154",
+    "port": 8881,
+    "hostname": "GOLDEN VIBE CITY Roleplay || S3",
+    "players": 0,
+    "max_players": 1000,
+    "gamemode": "GV 0.3",
+    "version": "0.3.7-R2",
+    "language": "ARBIC/English"
+  },
+  {
+    "ip": "45.81.254.191",
+    "port": 7777,
+    "hostname": "LSG | Grinding RP Free VIP | Play in browser: swedencode.com",
+    "players": 0,
+    "max_players": 599,
+    "gamemode": "LSG #2.1.151 [EN]",
+    "version": "omp 1.6.7.3218",
+    "language": "EN, RU, LT +4"
+  },
+  {
+    "ip": "149.56.41.53",
+    "port": 7778,
+    "hostname": "Apocalipse Brasil | DayZ | PC/Android | VOIP",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "Apocalipse BR 0.3.58 ALPHA P03",
+    "version": "0.3.7-R2",
+    "language": "Portugues-Brasil"
+  },
+  {
+    "ip": "193.70.94.12",
+    "port": 7777,
+    "hostname": "               ••• Polish Blood Server •••",
+    "players": 8,
+    "max_players": 150,
+    "gamemode": "Polish Blood v2.3",
+    "version": "0.3.7-R3",
+    "language": "•• Blood Andreas •• PL|Polish"
+  },
+  {
+    "ip": "213.32.120.180",
+    "port": 7777,
+    "hostname": "Adrenaline DM | RACE • DERBY • DRIFT • GG • ZM",
+    "players": 1,
+    "max_players": 30,
+    "gamemode": "DM/Race/Drift/Derby/RPG",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "80.66.82.40",
+    "port": 7777,
+    "hostname": "AMAZING-RP.com / BLACK [Amazing Online]",
+    "players": 871,
+    "max_players": 1000,
+    "gamemode": "RolePlay [3.8.3]",
+    "version": "",
+    "language": "06:06:10 [3.8.3]"
+  },
+  {
+    "ip": "198.50.156.231",
+    "port": 7777,
+    "hostname": "(ESP) SampDroid | Chat de Voz en Android·PC",
+    "players": 19,
+    "max_players": 1000,
+    "gamemode": "Chat de Voz en Espaсol",
+    "version": "0.3.7-R2",
+    "language": "Espaсol | Spanish"
+  },
+  {
+    "ip": "217.106.106.21",
+    "port": 7777,
+    "hostname": "B-O | C - 1 (#21) Moscow",
+    "players": 0,
+    "max_players": 1000,
+    "gamemode": "build 1.6 / app 177",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "46.174.55.176",
+    "port": 7777,
+    "hostname": "Arizona Role Play | Legacy",
+    "players": 1,
+    "max_players": 997,
+    "gamemode": "Arizona-rp Russian",
+    "version": "0.3.7-R3",
+    "language": "Russian"
+  },
+  {
+    "ip": "145.239.72.169",
+    "port": 7777,
+    "hostname": "Freeroam.gg - DM & Groups & Minigames [PC/Mobile]",
+    "players": 0,
+    "max_players": 200,
+    "gamemode": "Freeroam DM Groups Minigames",
+    "version": "omp 1.5.8.3079",
+    "language": "English/Portugues/Russian/Indonesian/EN"
+  },
+  {
+    "ip": "46.174.50.163",
+    "port": 7777,
+    "hostname": "SAMP DayZ | The New Era – Скоро",
+    "players": 0,
+    "max_players": 300,
+    "gamemode": "DayZ, Rust, Survival, Zombie",
+    "version": "0.3.7-R2",
+    "language": "Russian"
+  },
+  {
+    "ip": "15.235.72.16",
+    "port": 7777,
+    "hostname": "(ESP) SampDroid | RPG [BOOST BOXEO]",
+    "players": 32,
+    "max_players": 1000,
+    "gamemode": "RPG en Espaсol",
+    "version": "",
+    "language": "Espaсol | Spanish"
+  },
+  {
+    "ip": "194.147.32.44",
+    "port": 7777,
+    "hostname": "••••••••• Unicorn Server •••••••••",
+    "players": 1,
+    "max_players": 50,
+    "gamemode": "••• DM/DRIFT/RPG •••",
+    "version": "0.3.7-R3",
+    "language": "Russian/English"
+  },
+  {
+    "ip": "51.77.53.215",
+    "port": 3420,
+    "hostname": "Polski Serwer Irrelevan'dreas - discord.gg/MsPPZ5uV4X",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "IA 0.5 [26w50a]",
+    "version": "omp 1.6.7.3218",
+    "language": "Polski/Polish [PL]"
+  },
+  {
+    "ip": "193.106.248.215",
+    "port": 4050,
+    "hostname": ".: Zona America del Sur FreeRoam :. (Android/PC)",
+    "players": 0,
+    "max_players": 140,
+    "gamemode": "Freeroam/DM/Derby/Race",
+    "version": "omp 1.6.7.3218",
+    "language": "Espaсol-v2.1.5"
+  },
+  {
+    "ip": "51.222.17.115",
+    "port": 7786,
+    "hostname": "FORT - CARSON | TDM | LAGSHOTS",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "             FC TDM           ",
+    "version": "0.3.7-R3",
+    "language": "Spanish"
+  },
+  {
+    "ip": "178.63.13.150",
+    "port": 7777,
+    "hostname": "[CZ/SK/ENG] WTLS 4 - Vanocni bonusy",
+    "players": 3,
+    "max_players": 100,
+    "gamemode": "Freeroam RP Cops Race Gangs",
+    "version": "0.3.DL-R1",
+    "language": "Czech Slovak English SK"
+  },
+  {
+    "ip": "54.38.156.202",
+    "port": 7777,
+    "hostname": "littlewhitey's Deathmatch/Freeroam/Race",
+    "players": 0,
+    "max_players": 100,
+    "gamemode": "LW_LVDM v2.9.3",
+    "version": "0.3.7-R2",
+    "language": "All"
   },
   {
     "ip": "51.83.189.0",
@@ -1013,156 +1553,26 @@
     "ip": "31.56.25.158",
     "port": 7777,
     "hostname": "Lost Legacy RolePlay | Season 5",
-    "players": 1,
+    "players": 0,
     "max_players": 998,
     "gamemode": "Version 2",
     "version": "omp 1.6.7.3218",
     "language": "Arabic/English"
   },
   {
-    "ip": "46.31.77.170",
+    "ip": "51.83.174.78",
     "port": 7777,
-    "hostname": "««• Vegas Cops And Robbers V8 •»»",
-    "players": 2,
-    "max_players": 100,
-    "gamemode": "Cops And Robbers",
-    "version": "0.3.7-R2",
-    "language": "TurkceTRTurkish"
-  },
-  {
-    "ip": "92.62.251.204",
-    "port": 7777,
-    "hostname": "TRAINING - SANDBOX",
-    "players": 19,
-    "max_players": 500,
-    "gamemode": "TRAINING | SANDBOX | COPCHASE",
-    "version": "omp 1.6.7.3218",
-    "language": "English/Russian"
-  },
-  {
-    "ip": "80.66.82.194",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / GREEN [Amazing Online]",
-    "players": 658,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:10 [3.8.3]"
-  },
-  {
-    "ip": "185.169.134.84",
-    "port": 7777,
-    "hostname": "|       Trinity Roleplay  №1      |",
-    "players": 242,
-    "max_players": 970,
-    "gamemode": "Trinity GM Roleplay - 70079f2c",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "51.91.91.72",
-    "port": 7777,
-    "hostname": "GAME SERVER",
+    "hostname": "..::[RP]GameWorld::.. [CLASSIC] (RUS) (x2)",
     "players": 0,
-    "max_players": 50,
-    "gamemode": "Grand Larceny",
-    "version": "0.3.7-R2",
-    "language": "San Andreas"
-  },
-  {
-    "ip": "185.71.66.21",
-    "port": 7773,
-    "hostname": "Absolute RP | X3 опыт работы | Chromium",
-    "players": 255,
     "max_players": 1000,
-    "gamemode": "RolePlay/RP/RPG",
-    "version": "",
-    "language": "Russian/Русский/русский"
-  },
-  {
-    "ip": "176.31.198.241",
-    "port": 7777,
-    "hostname": "[ENG] WTLS 2 - Christmas bonuses",
-    "players": 227,
-    "max_players": 400,
-    "gamemode": "Freeroam RP Cops Race Gangs",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "45.144.155.9",
-    "port": 7796,
-    "hostname": "[-- INTENSE --][> GANG-WARS <][- BG -]",
-    "players": 13,
-    "max_players": 100,
-    "gamemode": "INTENSE 1.9 RC1",
-    "version": "0.3.7-R2",
-    "language": "Bulgarian"
-  },
-  {
-    "ip": "46.174.50.163",
-    "port": 7777,
-    "hostname": "SAMP DayZ | The New Era – Скоро",
-    "players": 0,
-    "max_players": 300,
-    "gamemode": "DayZ, Rust, Survival, Zombie",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "46.174.48.50",
-    "port": 7788,
-    "hostname": "Survival RP || New Fortress",
-    "players": 0,
-    "max_players": 25,
-    "gamemode": "Survival/Выживание",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "54.37.194.16",
-    "port": 7777,
-    "hostname": "Vice Roleplay ~ viceroleplay.com ~.gg/VICE [TR]",
-    "players": 260,
-    "max_players": 649,
-    "gamemode": "Vice Roleplay v4.5",
-    "version": "0.3.DL-R1",
-    "language": "Turkish"
-  },
-  {
-    "ip": "15.235.72.16",
-    "port": 7777,
-    "hostname": "(ESP) SampDroid | RPG en Android·PC | VOZ",
-    "players": 12,
-    "max_players": 1000,
-    "gamemode": "RPG en Espaсol",
-    "version": "0.3.7-R2",
-    "language": "Espaсol | Spanish"
-  },
-  {
-    "ip": "178.32.234.18",
-    "port": 7777,
-    "hostname": "[CZ/SK/ENG] WTLS - Vanocni bonusy",
-    "players": 83,
-    "max_players": 400,
-    "gamemode": "Freeroam RP Cops Race Gangs",
-    "version": "0.3.7-R2",
-    "language": "Czech Slovak English SK"
-  },
-  {
-    "ip": "80.66.82.219",
-    "port": 7777,
-    "hostname": "Мародёры | Выживание",
-    "players": 10,
-    "max_players": 300,
-    "gamemode": "Survival, DayZ, Rust, PvP",
+    "gamemode": "new ip: 194.147.32.211:7777",
     "version": "0.3.7-R2",
     "language": "Russian"
   },
   {
     "ip": "2.56.89.75",
     "port": 7777,
-    "hostname": "GTA:Liberty | PvP/Map Editor/Mini-missions",
+    "hostname": "GTA:Liberty | The last of the Freedom",
     "players": 0,
     "max_players": 995,
     "gamemode": "freeroam v0.1.49",
@@ -1170,294 +1580,34 @@
     "language": "ENG, RU"
   },
   {
-    "ip": "185.71.66.21",
-    "port": 7772,
-    "hostname": "Absolute RP | X3 | Titanium | GTA-SAMP.COM",
-    "players": 442,
-    "max_players": 1000,
-    "gamemode": "RolePlay/RP/RPG",
-    "version": "0.3.7-R2",
-    "language": "Russian/Русский/русский"
-  },
-  {
-    "ip": "54.38.156.202",
-    "port": 7777,
-    "hostname": "littlewhitey's Deathmatch/Freeroam/Race",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "LW_LVDM v2.9.3",
-    "version": "0.3.7-R2",
-    "language": "All"
-  },
-  {
-    "ip": "217.182.36.95",
-    "port": 7777,
-    "hostname": "                  Lawless Roleplay [Double EXP!]",
-    "players": 14,
-    "max_players": 500,
-    "gamemode": "LRP v2.5.70",
-    "version": "0.3.7-R3",
-    "language": "English"
-  },
-  {
-    "ip": "151.241.103.135",
-    "port": 7777,
-    "hostname": "RPG.GOLDEAGLE.RO | Winter: Quest/Drop/Gift/BP",
-    "players": 25,
-    "max_players": 200,
-    "gamemode": "EAGLE GM 20/12/2026",
-    "version": "omp 1.6.7.3218",
-    "language": "RO/EN"
-  },
-  {
-    "ip": "94.23.168.153",
-    "port": 7555,
-    "hostname": "Riven Roleplay S3",
-    "players": 0,
-    "max_players": 180,
-    "gamemode": "RivenRp",
-    "version": "omp 1.5.8.3079",
-    "language": "English"
-  },
-  {
-    "ip": "45.81.254.191",
-    "port": 8000,
-    "hostname": "SFG.LT | San Fierro Life | Play in browser: swedencode.com",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "SFG.LT #0.2.0[8]",
-    "version": "omp 1.6.7.3218",
-    "language": "EN, RU, LT +4"
-  },
-  {
-    "ip": "31.220.43.211",
-    "port": 7777,
-    "hostname": "[HUN] San Fierro TDM by LSW",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "San Fierro TDM - SFTDM v5.1.1",
-    "version": "0.3.7-R2",
-    "language": "Hungarian,magyar"
-  },
-  {
-    "ip": "194.147.32.40",
-    "port": 7777,
-    "hostname": "[SAB] CW/Training Server [0.3.7 | Lagshot]",
-    "players": 1,
-    "max_players": 50,
-    "gamemode": "BattleSpirit v12.8.1",
-    "version": "0.3.7-R2",
-    "language": "Multilanguage"
-  },
-  {
-    "ip": "162.222.17.43",
-    "port": 7777,
-    "hostname": "TFM GF Server [0.3DL]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "TDGF Gen14 OMP",
-    "version": "omp 1.4.0.2783",
-    "language": "Traditional Chinese/дё­ж–‡"
-  },
-  {
-    "ip": "144.217.62.159",
-    "port": 7777,
-    "hostname": "ARCADE PVP | #Fugas e PVP",
-    "players": 32,
-    "max_players": 200,
-    "gamemode": "Arcade PVP | Brasil",
-    "version": "0.3.7-R2",
-    "language": "Brasil [PT/BR]"
-  },
-  {
-    "ip": "144.31.156.197",
-    "port": 7777,
-    "hostname": "« FANTASY RP | Nova » | BONUS | t.me/fnts_rp",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "RolePlay",
-    "version": "0.3.7-R2",
-    "language": "All"
-  },
-  {
-    "ip": "193.70.94.12",
-    "port": 7777,
-    "hostname": "               ••• Polish Blood Server •••",
-    "players": 7,
-    "max_players": 150,
-    "gamemode": "Polish Blood v2.3",
-    "version": "0.3.7-R3",
-    "language": "•• Blood Andreas •• PL|Polish"
-  },
-  {
-    "ip": "66.70.160.240",
-    "port": 7777,
-    "hostname": "[ES/RP] Gotham City — Crea tu historia",
-    "players": 7,
-    "max_players": 300,
-    "gamemode": "Roleplay en espaсol",
-    "version": "omp 1.6.7.3218",
-    "language": "Espaсol"
-  },
-  {
-    "ip": "154.12.255.87",
-    "port": 7777,
-    "hostname": "Morpheus RP [Android/PC] 2x-Payday",
-    "players": 2,
-    "max_players": 450,
-    "gamemode": "RP - ESP - [PC/Android]",
-    "version": "0.3.7-R2",
-    "language": "Espaol v2.5"
-  },
-  {
     "ip": "51.255.203.71",
     "port": 7777,
     "hostname": "basdon.net aviation server - flying/piloting",
-    "players": 0,
+    "players": 1,
     "max_players": 50,
     "gamemode": "Aviation/Piloting/Flying plane",
     "version": "0.3.7-R2",
     "language": "English"
   },
   {
-    "ip": "37.221.209.130",
-    "port": 7783,
-    "hostname": "[HUN]StuntLife [STUNT, PARTY] | SynHosting",
-    "players": 1,
-    "max_players": 30,
-    "gamemode": "[HUN]Stunt Drift Party FUN TDM",
-    "version": "0.3.7-R2",
-    "language": "Magyar / Hungarian"
-  },
-  {
-    "ip": "185.71.66.14",
+    "ip": "51.75.131.194",
     "port": 7777,
-    "hostname": "Monser DM | Server Two",
-    "players": 18,
-    "max_players": 360,
-    "gamemode": "Monser DM && TDM",
-    "version": "0.3.7-R2",
-    "language": "Russian/English"
+    "hostname": "Mike's Cops and Robbers [XMAS]",
+    "players": 9,
+    "max_players": 104,
+    "gamemode": "Mike's Cops and Robbers",
+    "version": "0.3.7-R2 | 2.3.7 R4",
+    "language": "English"
   },
   {
-    "ip": "185.207.214.14",
-    "port": 5541,
-    "hostname": "« FANTASY RP | Pulsar » | BONUS | t.me/fnts_rp",
+    "ip": "194.147.32.55",
+    "port": 7777,
+    "hostname": "Русский дрифт сервер-1 [0.3.7]",
     "players": 0,
     "max_players": 50,
-    "gamemode": "RolePlay",
-    "version": "0.3.7-R2",
-    "language": "All"
-  },
-  {
-    "ip": "194.182.86.217",
-    "port": 7777,
-    "hostname": "CZ/SK | Galaxy - Party | Freeroam, Ukoly, Joby",
-    "players": 0,
-    "max_players": 200,
-    "gamemode": "Galaxy 4.0",
-    "version": "0.3.7-R3",
-    "language": "Czech"
-  },
-  {
-    "ip": "185.71.66.173",
-    "port": 7777,
-    "hostname": "DARK RUSSIA | Сервер: 01",
-    "players": 34,
-    "max_players": 1000,
-    "gamemode": "D-RP v8.2.0",
-    "version": "omp 1.5.8.0",
-    "language": "Russia"
-  },
-  {
-    "ip": "5.135.24.181",
-    "port": 7777,
-    "hostname": "The Streets | Las Calles | Cele Strazile | As Ruas [0]",
-    "players": 0,
-    "max_players": 40,
-    "gamemode": "Roleplay / Jobs / Games",
-    "version": "omp 1.5.8.3079",
-    "language": "EN / ES / RO / PT"
-  },
-  {
-    "ip": "91.219.149.29",
-    "port": 1126,
-    "hostname": ".•°•Русский•[eXtreme]•Сервер ™•°•.[0.3.7]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Drift ¤ Stunt ¤ Dm",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "198.50.207.187",
-    "port": 7777,
-    "hostname": "[ES] •|    Dixel Roleplay    |• ЎSistemas Unicos!",
-    "players": 12,
-    "max_players": 590,
-    "gamemode": "RP Espaсol v13.4.0",
-    "version": "0.3.7-R2",
-    "language": "Espaсol - Spanish"
-  },
-  {
-    "ip": "46.174.51.253",
-    "port": 7777,
-    "hostname": "[0.3.7]•°Русский•°•Night•°•Game°•[LagShot]",
-    "players": 2,
-    "max_players": 50,
-    "gamemode": "DM/TDM/Race/Drift/Stunt",
-    "version": "0.3.7-R2",
-    "language": "Россия"
-  },
-  {
-    "ip": "51.15.108.122",
-    "port": 1337,
-    "hostname": "SR_team Cheating",
-    "players": 0,
-    "max_players": 10,
-    "gamemode": "Prime-Hack CheatAllowing",
-    "version": "0.3.7-R2",
-    "language": ""
-  },
-  {
-    "ip": "51.222.17.115",
-    "port": 7786,
-    "hostname": "FORT - CARSON | TDM | LAGSHOTS",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "             FC TDM           ",
-    "version": "0.3.7-R3",
-    "language": "Spanish"
-  },
-  {
-    "ip": "80.66.82.196",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / SILVER [Amazing Online]",
-    "players": 679,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
+    "gamemode": "Drift non-DM Server",
     "version": "",
-    "language": "06:06:10 [3.8.3]"
-  },
-  {
-    "ip": "195.181.247.190",
-    "port": 7777,
-    "hostname": "LRG.LT - Lik iрtikimas tam, nuo ko pradлjai",
-    "players": 0,
-    "max_players": 124,
-    "gamemode": "LRG.LT 2022-06-18",
-    "version": "0.3.7",
-    "language": "Lietuviu k."
-  },
-  {
-    "ip": "185.207.214.14",
-    "port": 2081,
-    "hostname": "Eternal Role Play | EternalRP.com",
-    "players": 0,
-    "max_players": 300,
-    "gamemode": "Russia/RolePlay/RP/RPG",
-    "version": "0.3.7-R2",
-    "language": "Russian/Русский/русский"
+    "language": "Russian"
   },
   {
     "ip": "149.202.86.51",
@@ -1470,214 +1620,144 @@
     "language": "Lietuviu"
   },
   {
-    "ip": "80.66.82.41",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / SKY [Amazing Online]",
-    "players": 894,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:10 [3.8.3]"
+    "ip": "37.221.209.130",
+    "port": 7783,
+    "hostname": "~ Napi Csatlakozбsok: 13 ~ | SynHosting",
+    "players": 2,
+    "max_players": 30,
+    "gamemode": "[HUN]Stunt Drift Party FUN TDM",
+    "version": "0.3.7-R2",
+    "language": "Magyar / Hungarian"
   },
   {
-    "ip": "212.57.115.244",
+    "ip": "31.58.143.170",
     "port": 7777,
-    "hostname": "     •  RUSSIAN DRIFT SERVER  •  RDS  •  DM  •",
-    "players": 2,
-    "max_players": 50,
-    "gamemode": "   • Drift • Dm • Race •",
+    "hostname": "Crystal Pride | We will comeback",
+    "players": 312,
+    "max_players": 700,
+    "gamemode": "CPRP Dominator",
+    "version": "omp 1.4.0.2783",
+    "language": "Indonesia/English"
+  },
+  {
+    "ip": "51.178.191.128",
+    "port": 7777,
+    "hostname": "[OS] Old-School RP | 2xRP < 20lvl",
+    "players": 35,
+    "max_players": 200,
+    "gamemode": "OS:RP v9.0 by Brajant",
+    "version": "0.3.7-R2",
+    "language": "OS Republic"
+  },
+  {
+    "ip": "185.169.134.100",
+    "port": 7777,
+    "hostname": "- Excellent Dreams Role Play | Voice",
+    "players": 258,
+    "max_players": 500,
+    "gamemode": "« ED:RP »",
+    "version": "0.3.7-R2",
+    "language": "Georgian"
+  },
+  {
+    "ip": "151.243.226.15",
+    "port": 7777,
+    "hostname": "Xlantis Roleplay [2XP!]",
+    "players": 120,
+    "max_players": 347,
+    "gamemode": "XRP: V1.0.0",
     "version": "omp 1.6.7.3218",
-    "language": "Russian - English"
+    "language": "Malayalam/English"
+  },
+  {
+    "ip": "46.174.50.223",
+    "port": 7777,
+    "hostname": "•   С Е К Т О Р 2   •  ВЫЖИВАНИЕ  •",
+    "players": 191,
+    "max_players": 500,
+    "gamemode": "• Survival RPG •",
+    "version": "0.3.7-R2",
+    "language": "• КВЕСТЫ •"
+  },
+  {
+    "ip": "185.239.239.92",
+    "port": 7777,
+    "hostname": "RevolutionX DM/Stunt/Race/Freeroam v8.7.0 [0.3.7/DL]",
+    "players": 0,
+    "max_players": 994,
+    "gamemode": "Stunts/Race/DM/Freeroam/Events",
+    "version": "omp 1.6.7.3218",
+    "language": "English"
+  },
+  {
+    "ip": "185.71.66.173",
+    "port": 7777,
+    "hostname": "DARK RUSSIA | Сервер: 01",
+    "players": 25,
+    "max_players": 1000,
+    "gamemode": "D-RP v8.2.0",
+    "version": "omp 1.5.8.0",
+    "language": "Russia"
   },
   {
     "ip": "37.230.162.60",
     "port": 7777,
     "hostname": "SAMP DayZ | Выживание",
-    "players": 0,
+    "players": 2,
     "max_players": 200,
     "gamemode": "DayZ, Survival, Rust, Zombie",
     "version": "omp 1.6.7.3218",
     "language": "Russian/English"
   },
   {
-    "ip": "178.63.13.150",
+    "ip": "95.111.255.158",
     "port": 7777,
-    "hostname": "[CZ/SK/ENG] WTLS 4 - Vanocni bonusy",
+    "hostname": "• CODE5: Los Santos • Cops And Robbers [WINTER] •",
     "players": 2,
     "max_players": 100,
-    "gamemode": "Freeroam RP Cops Race Gangs",
-    "version": "0.3.DL-R1",
-    "language": "Czech Slovak English SK"
-  },
-  {
-    "ip": "80.66.82.189",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / LIME [Amazing Online]",
-    "players": 832,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:08 [3.8.3]"
-  },
-  {
-    "ip": "185.71.66.21",
-    "port": 7771,
-    "hostname": "Absolute RP | X3 опыт работы | Platinum",
-    "players": 1000,
-    "max_players": 1000,
-    "gamemode": "RPG/RolePlay/RP",
-    "version": "0.3.7-R2",
-    "language": "Russian/Русский/русский"
-  },
-  {
-    "ip": "185.169.134.85",
-    "port": 7777,
-    "hostname": "|       Trinity Roleplay  №2      |",
-    "players": 5,
-    "max_players": 970,
-    "gamemode": "Trinity GM Roleplay - 70079f2c",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "137.22.146.121",
-    "port": 7777,
-    "hostname": "AKe-RP | Ламповый самп | PC/Mobile",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "AKe-RP v1.3.3.7",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "51.83.172.144",
-    "port": 4052,
-    "hostname": "[UA/RU/ENG] Renaissance DM ~ Old School style",
-    "players": 0,
-    "max_players": 25,
-    "gamemode": "R:DM+RPG / Season 2 [1.4]",
-    "version": "omp 1.5.8.3079",
-    "language": "English, Russian, Ukrainian"
-  },
-  {
-    "ip": "80.66.82.192",
-    "port": 7777,
-    "hostname": "AMAZING-RP.com / RED [Amazing Online]",
-    "players": 973,
-    "max_players": 1000,
-    "gamemode": "RolePlay [3.8.3]",
-    "version": "",
-    "language": "06:06:10 [3.8.3]"
-  },
-  {
-    "ip": "145.239.72.169",
-    "port": 7777,
-    "hostname": "Freeroam.gg - DM & Groups & Minigames [PC/Mobile]",
-    "players": 0,
-    "max_players": 200,
-    "gamemode": "Freeroam DM Groups Minigames",
-    "version": "omp 1.5.8.3079",
-    "language": "English/Portugues/Russian/Indonesian/EN"
-  },
-  {
-    "ip": "51.83.49.125",
-    "port": 21251,
-    "hostname": "AFRICA ROLEPLAY",
-    "players": 1,
-    "max_players": 100,
-    "gamemode": "HOSTED BY V1",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "82.208.16.224",
-    "port": 7778,
-    "hostname": "[CZ/SK] Game4Fun.eu Party Server - Realny ostrov",
-    "players": 2,
-    "max_players": 79,
-    "gamemode": "Realny Ostrov v6.1.7",
-    "version": "0.3.7-R2",
-    "language": "Czech/Slovak"
-  },
-  {
-    "ip": "5.252.33.202",
-    "port": 7777,
-    "hostname": "Samp-Rp.Ru Legacy | Boost x2 and Donate x2",
-    "players": 332,
-    "max_players": 1000,
-    "gamemode": "Samp-Rp.Ru Russia",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "128.199.222.6",
-    "port": 7777,
-    "hostname": "RD Gangwars [Under Development]",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "TDM / Freeroam - ",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "104.234.180.88",
-    "port": 7777,
-    "hostname": "** GTA: Philippine Reality Roleplay (2X Salary) (2X EXP)",
-    "players": 29,
-    "max_players": 350,
-    "gamemode": "PHR-RP v5.5.500",
+    "gamemode": "C5 LSCnR v4.54 - Cops Gangs DM RP",
     "version": "omp 1.6.7.3218",
-    "language": "English/Filipino"
+    "language": "en es ru pt de pl fr tr it ro sr fil id"
   },
   {
-    "ip": "46.174.55.176",
+    "ip": "31.56.81.15",
     "port": 7777,
-    "hostname": "Arizona Role Play | Legacy",
-    "players": 1,
-    "max_players": 997,
-    "gamemode": "Arizona-rp Russian",
+    "hostname": "[M] Macedonia RPG | www.mrp.mk",
+    "players": 96,
+    "max_players": 600,
+    "gamemode": "M:RPG Winter v3.5.3",
+    "version": "omp 1.5.8.3079",
+    "language": "Macedonian"
+  },
+  {
+    "ip": "135.148.159.205",
+    "port": 7777,
+    "hostname": "[BRASIL] WAR EM LAS VEGAS | MINIGAMES / PVP |",
+    "players": 40,
+    "max_players": 529,
+    "gamemode": "Brasil PvP/DM/Minigames/CnR",
     "version": "0.3.7-R3",
-    "language": "Russian"
+    "language": "Portuguкs - Brasil (PT-BR)"
+  },
+  {
+    "ip": "51.83.189.15",
+    "port": 7777,
+    "hostname": "Rolex City Roleplay | S8",
+    "players": 0,
+    "max_players": 250,
+    "gamemode": "RLXS8",
+    "version": "omp 1.5.8.3079",
+    "language": "English"
   },
   {
     "ip": "80.66.82.195",
     "port": 7777,
     "hostname": "AMAZING-RP.com / AZURE [Amazing Online]",
-    "players": 756,
+    "players": 645,
     "max_players": 1000,
     "gamemode": "RolePlay [3.8.3]",
     "version": "",
-    "language": "06:06:10 [3.8.3]"
-  },
-  {
-    "ip": "185.207.214.14",
-    "port": 2961,
-    "hostname": "\b\b\bРуСсКиЙ\b\b\b[СССР_2]\b\b\bСеРвЕр\b\b\b",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "|°•°\bORIGINAL\b°•°|",
-    "version": "0.3.7-R2",
-    "language": "RU/KZ/UA/BY"
-  },
-  {
-    "ip": "54.38.218.179",
-    "port": 7777,
-    "hostname": "SA:MP Turkiye CnR | En Iyi Hirsiz Polis | PC/Mobil",
-    "players": 12,
-    "max_players": 761,
-    "gamemode": "Turkiye/HirsizPolis/Turkey/CNR",
-    "version": "0.3.DL-R1",
-    "language": "Turkish"
-  },
-  {
-    "ip": "46.174.49.47",
-    "port": 7790,
-    "hostname": "RAISE PROJECT (by Zaebalo)",
-    "players": 0,
-    "max_players": 98,
-    "gamemode": "Test",
-    "version": "0.3.7-R2",
-    "language": "Russian"
+    "language": "06:06:11 [3.8.3]"
   },
   {
     "ip": "188.212.101.123",
@@ -1690,153 +1770,73 @@
     "language": "EN"
   },
   {
-    "ip": "15.204.145.236",
-    "port": 7777,
-    "hostname": "GTA NewGamers #2 | New York RP | PayDay X4",
-    "players": 151,
-    "max_players": 1000,
-    "gamemode": "RP - ESP - [PC/Android]",
-    "version": "0.3.7-R2",
-    "language": "ESP v6.2.141"
-  },
-  {
-    "ip": "188.127.241.74",
-    "port": 2166,
-    "hostname": "•• HARVY RP | 10 LVL | Summit | 100KK, 5K Donate •",
-    "players": 0,
-    "max_players": 1000,
-    "gamemode": "Harvy RP",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "51.77.53.215",
-    "port": 3420,
-    "hostname": "Polski Serwer Irrelevan'dreas - discord.gg/MsPPZ5uV4X",
-    "players": 0,
-    "max_players": 50,
-    "gamemode": "IA 0.5 [26w50a]",
-    "version": "omp 1.6.7.3218",
-    "language": "Polski/Polish [PL]"
-  },
-  {
-    "ip": "91.121.237.129",
-    "port": 7777,
-    "hostname": "OnlySAMP - Freeroam/Roleplay",
+    "ip": "46.174.50.46",
+    "port": 7793,
+    "hostname": "[0.3.7] RUSSIAN DRIFT+ DM | 2017-2026 • SDD",
     "players": 1,
-    "max_players": 50,
-    "gamemode": "Freeroam/Roleplay",
+    "max_players": 100,
+    "gamemode": "DRIFT • DM v3.0.3,1*",
     "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "194.147.32.4",
-    "port": 7777,
-    "hostname": "Crime Streets RPG Orange",
-    "players": 4,
-    "max_players": 97,
-    "gamemode": "CS:RPG v1.1a",
-    "version": "0.3.7-R3",
     "language": "Russian"
   },
   {
-    "ip": "185.53.130.171",
-    "port": 1337,
-    "hostname": "[XPS] - {0.3.7-R2} Xtreme Paradise Stunters - o.O",
-    "players": 0,
-    "max_players": 200,
-    "gamemode": "Stunt|Race|DM|Drift",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "176.31.198.244",
-    "port": 7777,
-    "hostname": "[ENG] WTLS 2 - Christmas bonuses",
-    "players": 229,
-    "max_players": 400,
-    "gamemode": "Freeroam RP Cops Race Gangs",
-    "version": "0.3.7-R2",
-    "language": "English"
-  },
-  {
-    "ip": "95.111.255.158",
-    "port": 7777,
-    "hostname": "• CODE5: Los Santos • Cops And Robbers [WINTER] •",
-    "players": 9,
-    "max_players": 103,
-    "gamemode": "C5 LSCnR v4.54 - Cops Gangs DM RP",
-    "version": "omp 1.6.7.3218",
-    "language": "en es ru pt de pl fr tr it ro sr fil id"
-  },
-  {
-    "ip": "5.83.43.171",
-    "port": 7777,
-    "hostname": "Infinite Stuntage | v7.5 - Gangs/Jobs/Quest ++ !",
-    "players": 0,
-    "max_players": 100,
-    "gamemode": "Stunt/Race/DM/Gangs/Freeroam",
-    "version": "0.3.7-R2",
-    "language": "Romana/English"
+    "ip": "5.249.164.235",
+    "port": 7779,
+    "hostname": "Kurdia City Roleplay",
+    "players": 13,
+    "max_players": 60,
+    "gamemode": "Kurdia City v1.5",
+    "version": "omp 1.5.8.3079",
+    "language": "EN"
   },
   {
     "ip": "51.38.143.249",
     "port": 7777,
     "hostname": "Arizona | FUN | PC/Mobile",
-    "players": 6,
+    "players": 13,
     "max_players": 150,
     "gamemode": "Arizona-rp Russian",
-    "version": "0.3.7-R2",
-    "language": "Russian"
-  },
-  {
-    "ip": "142.44.178.195",
-    "port": 7777,
-    "hostname": "Dark Street Roleplay | Evento de Natal",
-    "players": 0,
-    "max_players": 250,
-    "gamemode": "DKS-RP: Edition 4",
-    "version": "omp 1.5.8.3217",
-    "language": "Portuguкs - Brasil"
-  },
-  {
-    "ip": "46.174.52.246",
-    "port": 7777,
-    "hostname": "•[0.3.7]•РУССКИЙ ДРИФТ СЕРВЕР • RDS • | Акция x2",
-    "players": 26,
-    "max_players": 300,
-    "gamemode": "DRIFT | DM | GANGWAR",
-    "version": "0.3.7-R2",
+    "version": "",
     "language": "Russian"
   },
   {
     "ip": "94.72.112.4",
     "port": 7979,
     "hostname": "DelPatio Zone RP | Experiencia x2",
-    "players": 4,
+    "players": 5,
     "max_players": 500,
     "gamemode": "DZ:RP v1.85",
     "version": "0.3.7-R2",
     "language": "Espaсol - Spanish"
   },
   {
-    "ip": "151.241.103.157",
+    "ip": "51.91.91.72",
     "port": 7777,
-    "hostname": "[BE-XMAS] BALKAN EXTAZY | ODRADJEN UNBAN ...",
-    "players": 28,
-    "max_players": 500,
-    "gamemode": "BEXTAZY | v6.1.5 WE",
-    "version": "omp 1.6.7.3218",
-    "language": "Balkan"
+    "hostname": "GAME SERVER",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "Grand Larceny",
+    "version": "0.3.7-R2",
+    "language": "San Andreas"
   },
   {
-    "ip": "5.249.164.235",
-    "port": 7779,
-    "hostname": "Kurdia City Roleplay",
-    "players": 16,
-    "max_players": 60,
-    "gamemode": "Kurdia City v1.5",
-    "version": "omp 1.5.8.3079",
-    "language": "EN"
+    "ip": "149.56.252.191",
+    "port": 7777,
+    "hostname": "[BPS] Novo IP: 151.242.227.107:7777",
+    "players": 568,
+    "max_players": 500,
+    "gamemode": "Shox",
+    "version": "0.3.7",
+    "language": "Portuguese"
+  },
+  {
+    "ip": "5.196.112.105",
+    "port": 7701,
+    "hostname": "• World Drift Mobile | Дрифт трассы | Test •",
+    "players": 0,
+    "max_players": 50,
+    "gamemode": "Magic, Drift, Fun",
+    "version": "0.3.7-R2",
+    "language": "English/Russian"
   }
 ]
