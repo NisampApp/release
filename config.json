@@ -10,9 +10,18 @@
   "theme": {
     "accent": "#FF6B35",
     "accentLight": "#FF8A65",
-    "background": "#121212",
-    "surface": "#1C1C1E",
+    "connect": "#22C55E",
+    "connectEnd": "#10B981",
+    "offline": "#FF6B6B",
+    "background": "#0E0E12",
+    "backgroundBottom": "#18181E",
+    "glow": "#FF6B35",
+    "surface": "#1A1B21",
+    "surfaceHigh": "#26272E",
+    "glassBorder": "#26FFFFFF",
     "dialogBorder": "#808080",
-    "connect": "#22C55E"
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#A0A1AC",
+    "textMuted": "#6E6F7A"
   }
 }
