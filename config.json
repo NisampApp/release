@@ -1,1 +1,18 @@
-{"apk":"https://github.com/NisampApp/release/nisamp-v1.apk","data":"","servers":{"internet":"https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json","promoted":"https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"},"version":"1.0.0"}
+{
+  "apk": "https://github.com/NisampApp/release/nisamp-v1.0.0.apk",
+  "data": "http://100.64.63.60:8080/dl/ztncvk7p6/gamefiles_stable_dedup.zip",
+  "servers": {
+    "internet": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json",
+    "promoted": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"
+  },
+  "version": "1.0.0",
+  "updateExceptionVersions": [],
+  "theme": {
+    "accent": "#FF6B35",
+    "accentLight": "#FF8A65",
+    "background": "#121212",
+    "surface": "#1C1C1E",
+    "dialogBorder": "#808080",
+    "connect": "#22C55E"
+  }
+}
