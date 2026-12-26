@@ -1,27 +1,27 @@
 {
-  "apk": "https://github.com/NisampApp/release/nisamp-v1.0.0.apk",
+  "apk": "https://github.com/NisampApp/release/nisamp-v1.0.1.apk",
   "data": "http://100.64.63.60:8080/dl/ztncvk7p6/gamefiles_stable_dedup.zip",
   "servers": {
     "internet": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json",
     "promoted": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "updateExceptionVersions": [],
   "theme": {
-    "accent": "#FF6B35",
-    "accentLight": "#FF8A65",
-    "connect": "#22C55E",
-    "connectEnd": "#10B981",
-    "offline": "#FF6B6B",
-    "background": "#0E0E12",
-    "backgroundBottom": "#18181E",
-    "glow": "#FF6B35",
-    "surface": "#1A1B21",
-    "surfaceHigh": "#26272E",
-    "glassBorder": "#26FFFFFF",
-    "dialogBorder": "#808080",
-    "textPrimary": "#FFFFFF",
-    "textSecondary": "#A0A1AC",
-    "textMuted": "#6E6F7A"
+    "accent": "#7C3AED",
+    "accentLight": "#A78BFA",
+    "connect": "#15803D",
+    "connectEnd": "#166534",
+    "offline": "#B91C1C",
+    "background": "#F8F5FF",
+    "backgroundBottom": "#EEE8FB",
+    "glow": "#A78BFA",
+    "surface": "#FFFFFF",
+    "surfaceHigh": "#F3EFFC",
+    "glassBorder": "#E4DDF5",
+    "dialogBorder": "#DCD4F0",
+    "textPrimary": "#1E1638",
+    "textSecondary": "#5F5879",
+    "textMuted": "#6F6989"
   }
 }
