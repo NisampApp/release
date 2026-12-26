@@ -1,5 +1,5 @@
 {
-  "apk": "https://github.com/NisampApp/release/nisamp-v1.0.1.apk",
+  "apk": "https://github.com/NisampApp/release/releases/download/v1.0.1/nisamp-v1.0.1.apk",
   "data": "http://100.64.63.60:8080/dl/ztncvk7p6/gamefiles_stable_dedup.zip",
   "servers": {
     "internet": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json",
