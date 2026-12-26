@@ -5,7 +5,7 @@
     "internet": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json",
     "promoted": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"
   },
-  "version": "1.0.1",
+  "version": "1.0.0",
   "updateExceptionVersions": [],
   "theme": {
     "accent": "#7C3AED",
