@@ -5,6 +5,10 @@
     "internet": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json",
     "promoted": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"
   },
+  "splashBackgroundImage": {
+    "url": "https://raw.githubusercontent.com/NisampApp/release/main/splash-background.jpg",
+    "hash": "f4c53e7a8782028bca4f3be76b05e6c037a2f3e59139a05ed849c6893f64e41f"
+  },
   "version": "1.0.0",
   "updateExceptionVersions": [],
   "theme": {
