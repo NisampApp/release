@@ -6,8 +6,8 @@
     "promoted": "https://raw.githubusercontent.com/NisampApp/release/main/servers-internet.json"
   },
   "splashBackgroundImage": {
-    "url": "https://raw.githubusercontent.com/NisampApp/release/main/splash-grove-vagos.jpg",
-    "hash": "9b89fe278829ecc6d7f56d2d0ff624047cfbf20d4bd07ff29d0df89c571f12bd"
+    "url": "https://raw.githubusercontent.com/NisampApp/release/main/gta-week-banner.jpg",
+    "hash": "dbe02f67b861d99dfb7fb87d0880f1f0d967105f41adc284387d1df625df4329"
   },
   "version": "1.0.0",
   "updateExceptionVersions": [],
